@@ -6,7 +6,6 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
 
 
 ### List of contents
-[Back to the top](#jombot-wiki)
 
 - [About this project](#about-this-project)
     - [Fusion 360](#fusion-360)
@@ -16,13 +15,13 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
 
 
 ### About this project
-[Back to the top](#jombot-wiki)
 
 This project is a result of a test for a master's degree. During this project our main goal is to create a robot arm and document the learning process. We will in this documentation write down what we have learned along the way, what we had to or chose to do to make it easier to work on this project and how we the process of learning the necessary tools was and how it could be made better.
 
+[Back to the top](#jombot-wiki)
+
 
 ### Software and computing tools
-[Back to the top](#jombot-wiki)
 
 During this project we have been using multiple software and tools to make the project as easy and efficient as possible to make.
 The software's and tools we currently have used in the project this far is the following:
@@ -34,6 +33,8 @@ The software's and tools we currently have used in the project this far is the f
 During the project as well as the software and tools listed above, we have also used the following [Insert word here]:
 - Project Licenses
 - Markdown (MD) language
+
+[Back to the top](#jombot-wiki)
 
 #### Fusion 360
 
@@ -52,3 +53,5 @@ Here is a link to choosealicense.com: [https://choosealicense.com/](https://choo
 MD language was also pretty easy to get into. To write the pages we started fairly early to get into the MD language. Upp till now we haven't used many video tutorials. But a cheat sheet we found, a GitHub template we were provided with, and some Google or Stack Overflow. The cheat sheet contains a verry detailed list of syntaxes and how to use them and also links to more information on every specific topic if the cheat sheet was not clear enough.
 
 Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat-sheet](https://www.markdownguide.org/cheat-sheet)
+
+[Back to the top](#jombot-wiki)
