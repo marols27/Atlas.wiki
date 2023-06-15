@@ -7,16 +7,16 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
 
 ### List of contents
 
-- [About this project]()
-- [Software and computing tools]()
+- [About this project](#About-this-project)
+- [Software and computing tools](#Software-and-computing-tools)
 
 
-### About this project
+### About this project {#About-this-project}
 
 This project is a result of a test for a master's degree. During this project our main goal is to create a robot arm and document the learning process. We will in this documentation write down what we have learned along the way, what we had to or chose to do to make it easier to work on this project and how we the process of learning the necessary tools was and how it could be made better.
 
 
-### Software and computing tools
+### Software and computing tools {#Software-and-computing-tools}
 
 During this project we have been using multiple software and tools to make the project as easy and efficient as possible to make.
 The software's and tools we currently have used in the project this far is the following:
