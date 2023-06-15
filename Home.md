@@ -33,38 +33,32 @@ The Fusion software was easy to get started with. If you are a student, you can 
 [Here is a link to the course page.](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
 
 d
-d
-d
-dd
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
+
 d
 
 d
-d
-d
+
 d
 
 d
+
 d
+
+
 d
+
 d
+
 d
+
 d
+
 d
+
+d
+
+d
+
+d
+
 d
