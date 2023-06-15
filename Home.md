@@ -7,8 +7,8 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
 
 ### List of contents [Back to the top](https://github.com/marols27/JomBot/wiki#readme-top)
 
-- [About this project](https://github.com/marols27/JomBot/wiki#About-this-project)
-- [Software and computing tools](https://github.com/marols27/JomBot/wiki#Software-and-computing-tools)
+- [About this project](https://github.com/marols27/JomBot/wiki#about-this-project)
+- [Software and computing tools](https://github.com/marols27/JomBot/wiki#software-and-computing-tools)
 
 
 ### About this project [Back to the top](https://github.com/marols27/JomBot/wiki#readme-top)
