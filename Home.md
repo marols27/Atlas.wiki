@@ -1,3 +1,5 @@
 # JomBot Wiki
 
-Hello, for this project the wiki will be used as a project log. It will describe more what the project is, and why we do it. And also document the challenges we have encountered and how we resolved them.
+### Introduction
+
+Welcome to the JomBot Project. This is a project made to test a master's degree class. In this Wiki you will find information about what the project is, why the project exists, the process of the project, problems and solutions. For more information about how to use the project assets, check out the README file presented when loading the home screen for the JomBot GitHub Page.
