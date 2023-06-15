@@ -31,34 +31,3 @@ During the project as well as the software and tools listed above, we have also 
 
 The Fusion software was easy to get started with. If you are a student, you can upload your students' proofs and get a free student access. The software itself is easy enough to learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. You even get a final test at the end, so you are ready to do create any 3D models in Fusion.
 [Here is a link to the course page.](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
-
-d
-
-d
-
-d
-
-d
-
-d
-
-d
-
-
-d
-
-d
-
-d
-
-d
-
-d
-
-d
-
-d
-
-d
-
-d
