@@ -8,7 +8,6 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
 ### List of contents
 
 - [About this project]()
-
 - [Software and computing tools]()
 
 
