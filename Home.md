@@ -12,6 +12,7 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
     - [Fusion 360](#fusion-360)
     - [Licensing](#licencing)
     - [Markdown Language](#markdown)
+- [Tests](#tests)
 
 
 ### About this project
@@ -53,3 +54,5 @@ MD language was also pretty easy to get into. To write the pages we started fair
 Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat-sheet](https://www.markdownguide.org/cheat-sheet)
 
 [Back to the top](#jombot-wiki)
+
+### Tests
