@@ -10,8 +10,8 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
 
 - [About this project](#about-this-project)
  - [Fusion 360](#fusion-360)
- - [Licencing]()
- - [Markdown Language]()
+ - [Licencing](#licencing)
+ - [Markdown Language](#markdown)
 - [Software and computing tools](#software-and-computing-tools)
 
 
