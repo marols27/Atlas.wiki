@@ -35,9 +35,14 @@ During the project as well as the software and tools listed above, we have also 
 **Fusion 360**
 
 The Fusion software was easy to get started with. If you are a student, you can upload your students' proofs and get a free student access. The software itself is easy enough to learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. You even get a final test at the end, so you are ready to do create any 3D models in Fusion.
-[Here is a link to the course page.](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
+Here is a link to the 90 min course: [https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
+
+**Licensing**
+
+Licensing a project on GitHub is easy. On the creation of a new repository, you can easily add a license template of your needs. If you created your repository without the license file, you can still just create a new file on GitHub directly and add in the license pallet of your choice. If you have difficulties with picking the license, we found this webpage choosalicense.com that helps you choose between multiple licenses based on your needs as well as explain to you why it is a good idea to have a license included.
+Here is a link to choosealicense.com: [https://choosealicense.com/](https://choosealicense.com/)
 
 **Markdown**
 
 MD language was also pretty easy to get into. To write the pages we started fairly early to get into the MD language. Upp till now we haven't used many video tutorials. But a cheat sheet we found, a GitHub template we were provided with, and some Google or Stack Overflow. The cheat sheet contains a verry detailed list of syntaxes and how to use them and also links to more information on every specific topic if the cheat sheet was not clear enough.
-[Here is a ling to the cheat sheet.](https://www.markdownguide.org/cheat-sheet)
+Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat-sheet](https://www.markdownguide.org/cheat-sheet)
