@@ -63,4 +63,6 @@ Here is an image of the cross sections:
 ![Could not load image]("C:\Users\marti\OneDrive\Desktop\Jobb Filer\GithubFiles\Images\Cross_Sections.png")
 
 We also drilled holes in the beams as the black dot's marks at the image, all at the same place to easier attach loads to them using a string we also tried to drill the holes at the same distance from the cross-section edges to make the measurements more consistent.
-However, the original plan was to print the beams with holes in them, but we printed them verticaly to save plastic from the support materials on the H and square donut beams. But we printed them to high with too many vibrations in the printer, so the printer never got to print the holes located at the verry top of the prints which is why we drilled them instead.
+However, the original plan was to print the beams with holes in them, but we printed them vertically to save plastic from the support materials on the H and square donut beams. But we printed them to high with too many vibrations in the printer, so the printer never got to print the holes located at the verry top of the prints which is why we drilled them instead.
+
+There were also some problems with the prints warping on the print bed, where we for now tried to add a "brim" to the print, but it dit not change the result.
