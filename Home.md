@@ -56,3 +56,7 @@ Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat
 [Back to the top](#jombot-wiki)
 
 ### Tests
+
+In this project we have also tested different cross sections and print rotations, to see what kind of strength we get off the material.
+We tested a square section, an H section and square donut section. For the square section we also tested two different printing rotations.
+
