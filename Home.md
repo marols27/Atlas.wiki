@@ -67,3 +67,6 @@ However, the original plan was to print the beams with holes in them, but we pri
 
 There were also some problems with the prints warping on the print bed, where we for now tried to add a "brim" to the print, but it did not change the result. So far it seems to only happen with bigger prints, which have their longer sides parallel with the print bed.
 I suspect that the cause is that when the plastic is heated and printed on to the print bed it expands, and when it cools down it shrinks. On smaller builds or smaller contact surfaces to the build plate, this doesn't have much effect as the plastic won't shrink much, but on bigger prints with bigger contact to the print bed the shrinking in all the plastic has allot more to say, as the plastic at the edges will move more as the rest is shrinking.
+
+We also encountered problems with too tall prints if they were too thin. Not surprise though it tipped over in the middle of the printing due to the vibrations in the printer. To fix this we tried to slow down the acceleration of the machine significantly and also use the raft function in Bambu Studio. In most slicers there is a raft printing function that creates a tiny fundament at the bottom of the printed file. This greatly helps the stability of the object during the printing process.
+
