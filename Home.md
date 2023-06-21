@@ -13,7 +13,7 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
     - [Licensing](#licencing)
     - [Markdown Language](#markdown)
 - [Tests](#tests)
-    - [Stress test](#stress test)
+    - [Stress test](#stress-test)
 
 
 ### About this project
@@ -118,3 +118,5 @@ The horizontally printed square was not included as the difference can be applie
 **Conclusion:**
 
 Based on the different test results we found that the Laying Down H Beam was the strongest cross section. To make it even stronger you could print it horizontally. Also, during this test we used no kind of optimization formulars to find the best dimensions for each cross section, we only made sure that the area of the cross section was 1 cm^2^. So, if you would make the beams even stronger you could find out the optimal thicknesses for the Square Donut Beam and the H Beam as these can also have great effect on the result.
+
+[Back to the top](#jombot-wiki)
