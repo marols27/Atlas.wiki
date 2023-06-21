@@ -13,6 +13,7 @@ Welcome to the JomBot Project. This is a project made to test a master's degree 
     - [Licensing](#licencing)
     - [Markdown Language](#markdown)
 - [Tests](#tests)
+    - [Stress test](#stress test)
 
 
 ### About this project
@@ -56,6 +57,8 @@ Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat
 [Back to the top](#jombot-wiki)
 
 ### Tests
+
+#### Stress test
 
 In this project we have also tested different cross sections and print rotations, to see what kind of strength we get off the material. We tested a square section, an H section and square donut section. For the square section we also tested two different printing rotations. Laying down, and risen up. We tested the 2 different rotations to also check how the rotations of the layers would affect the strength of the beams.
 Here is an image of the cross sections:
