@@ -75,5 +75,5 @@ The ruler was clamped on a table edge with most of its ruler arms hanging out of
 
 The setup:
 
-<img src="https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg" width="200" height="100">
+<img src="https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg" width="50%" height="50%">
 
