@@ -90,10 +90,28 @@ Here are the images from the test in a descriptive table:
 | Square Beam Standing Up Print | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print%20Loaded.JPG"> |
 | Square Donut Beam | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam%20Loaded.JPG"> |
 
-Note:
+**Note:**
+
 There were two different Square Beam prints, one printed while standing up and the other one lying down. The rest of the prints were printed standing up. However, the H beam was tested in two directions as the cross section had 2 different rotations that could be tested. The laying down print had some errors due to the shrinking during the print and the images where retaken with the setup re assembled with a slightly new camera position.
 Also, the H beam and the square donut beam where failure prints that tipped over during printing. I decided to use them still as they seemed to be good enough to use. I measured the other prints from the lengths of the failed first 2 beams and printed them with the same length. I manually drilled the holes in the H and Square Donut beams, but the other ones were printed with holes successfully. The wholes are centered on every beam cross section, and I positioned the center of the wholes 17 mm away from the beams far edge.
 
-Analysis of images:
-The Square Beam Laying Down Print where already slightly bent before applying the load. But if we compare the difference in bends between the Laying Down and Standing Up Squares, there is a slight difference between the two. Where the standing up print bends slightly more than the laying down one.
 
+**Analysis of images:**
+
+The Square Beam Laying Down Print where already slightly bent before applying the load. But if we compare the difference in bends between the Laying Down and Standing Up Squares, there is a slight difference between the two. Where the standing up print is slightly more bent than the laying down one.
+Then when we compare the vertically printed beams, we clearly see that the beam with the biggest bend change is the normal square one. Then ranging from the biggest bend difference to the smallest:
+#2 Standing H, #3 Donut Square and #4 Lying Down H.
+
+Here is a table of ranges excluding the horizontally printed square beam print ranged by the strongest:
+| Position | Beam Name |
+| --- | --- |
+| #1 | Lying Down H |
+| #2 | Donut Square |
+| #3 | Standing H |
+| #4 | Vertical Printed Square |
+
+The horizontally printed square was not included as the difference can be applied to the other cross sections Aswell.
+
+**Conclusion:**
+
+Based on the different test results we found that the Laying Down H Beam was the strongest cross section. To make it even stronger you could print it horizontally. Also, during this test we used no kind of optimization formulars to find the best dimensions for each cross section, we only made sure that the area of the cross section was 1 cm^2^. So, if you would make the beams even stronger you could find out the optimal thicknesses for the Square Donut Beam and the H Beam as these can also have great effect on the result.
