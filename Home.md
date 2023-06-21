@@ -84,7 +84,7 @@ Here are the images from the test in a descriptive table:
 
 | Cross Section Name | Beam Without Load | Beam With Load |
 | --- | --- | --- |
-| H Beam Lying Down | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying.JPG" width="90%" height="90%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying%20Loaded.JPG"> |
+| H Beam Lying Down | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying%20Loaded.JPG"> |
 | H Beam Standing Up | <img src="https://github.com/marols27/JomBot/blob/main/images/B%20H%20Beam%20Standing.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/B%20H%20Beam%20Standing%20Loaded.JPG"> |
 | Square Beam Laying Down Print | <img src="https://github.com/marols27/JomBot/blob/main/images/C%20Square%20Beam%20Laying%20Down%20Print.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/C%20Square%20Laying%20Down%20Print%20Loaded.JPG"> |
 | Square Beam Standing Up Print | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print.JPG" > | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print%20Loaded.JPG"> |
