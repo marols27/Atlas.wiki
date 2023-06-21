@@ -120,3 +120,8 @@ The horizontally printed square was not included as the difference can be applie
 Based on the different test results we found that the Laying Down H Beam was the strongest cross section. To make it even stronger you could print it horizontally. Also, during this test we used no kind of optimization formulars to find the best dimensions for each cross section, we only made sure that the area of the cross section was 1 cm^2^. So, if you would make the beams even stronger you could find out the optimal thicknesses for the Square Donut Beam and the H Beam as these can also have great effect on the result.
 
 [Back to the top](#jombot-wiki)
+
+#### Bearings test
+
+For a robot arm such as this we need bearings to rotate the robots' joints, for now we are looking into some bearings premade, and edited them to suit our needs.
+The bearings we used can be found at the [Autodesk Instructables (direct link)](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) web page, which contains 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to extend the inner circle to fit another set of holes for bolts. We also resized the project overall and printed a test file.
