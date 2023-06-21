@@ -74,5 +74,6 @@ Finally! The test itself consisted of a bottle of water weighing about 616 grams
 The ruler was clamped on a table edge with most of its ruler arms hanging out of the edge of the table. I clamped the arms together using another clamp. and directly next to the ruler I now put the beams for testing, using a 3rd clamp to hold it in position. I used the rulers' marks to have somewhat of a consistent distance between the clamped down edge of the beams and the table edge. The beams had holes drilled in the end hanging out in the air from the table, these were used to tie the string and the bottle to the beams.
 
 The setup:
+
 <img src="[image.png](https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg)" width="200" height="100">
 
