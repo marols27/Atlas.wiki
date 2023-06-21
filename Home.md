@@ -84,9 +84,16 @@ Here are the images from the test in a descriptive table:
 
 | Cross Section Name | Beam Without Load | Beam With Load |
 | --- | --- | --- |
-| H Beam Lying Down | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying%20Loaded.JPG"> |
+| H Beam Lying Down | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying%20Loaded.JPG" width="110%" height="110%"> |
 | H Beam Standing Up | <img src="https://github.com/marols27/JomBot/blob/main/images/B%20H%20Beam%20Standing.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/B%20H%20Beam%20Standing%20Loaded.JPG"> |
 | Square Beam Laying Down Print | <img src="https://github.com/marols27/JomBot/blob/main/images/C%20Square%20Beam%20Laying%20Down%20Print.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/C%20Square%20Laying%20Down%20Print%20Loaded.JPG"> |
 | Square Beam Standing Up Print | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print.JPG" > | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print%20Loaded.JPG"> |
 | Square Donut Beam | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam.JPG"> | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam%20Loaded.JPG"> |
+
+Note:
+There were two different Square Beam prints, one printed while standing up and the other one lying down. The rest of the prints were printed standing up. However, the H beam was tested in two directions as the cross section had 2 different rotations that could be tested. The laying down print had some errors due to the shrinking during the print and the images where retaken with the setup re assembled with a slightly new camera position.
+Also, the H beam and the square donut beam where failure prints that tipped over during printing. I decided to use them still as they seemed to be good enough to use. I measured the other prints from the lengths of the failed first 2 beams and printed them with the same length. I manually drilled the holes in the H and Square Donut beams, but the other ones were printed with holes successfully. The wholes are centered on every beam cross section, and I positioned the center of the wholes 17 mm away from the beams far edge.
+
+Analysis of images:
+The Square Beam Laying Down Print where already slightly bent before applying the load. But if we compare the difference in bends between the Laying Down and Standing Up Squares, there is a slight difference between the two. Where the standing up print bends slightly more than the laying down one.
 
