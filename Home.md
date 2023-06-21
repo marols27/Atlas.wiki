@@ -70,3 +70,9 @@ I suspect that the cause is that when the plastic is heated and printed on to th
 
 We also encountered problems with too tall prints if they were too thin. Not surprise though it tipped over in the middle of the printing due to the vibrations in the printer. To fix this we tried to slow down the acceleration of the machine significantly and also use the raft function in Bambu Studio. In most slicers there is a raft printing function that creates a tiny fundament at the bottom of the printed file. This greatly helps the stability of the object during the printing process.
 
+Finally! The test itself consisted of a bottle of water weighing about 616 grams, the printed beams, flexible ruler, string and couple of clamps. I also used a camera with stand to take consistent poisoned pictures.
+The ruler was clamped on a table edge with most of its ruler arms hanging out of the edge of the table. I clamped the arms together using another clamp. and directly next to the ruler I now put the beams for testing, using a 3rd clamp to hold it in position. I used the rulers' marks to have somewhat of a consistent distance between the clamped down edge of the beams and the table edge. The beams had holes drilled in the end hanging out in the air from the table, these were used to tie the string and the bottle to the beams.
+
+The setup:
+![Could not load image](https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg)
+
