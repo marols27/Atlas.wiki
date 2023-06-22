@@ -6,6 +6,7 @@
 - [Welcome](#welcome)
 - [Introduction](introduction)
 - [Software and computing tools](#software-and-computing-tools)
+    - [Overview](#overview)
     - [Fusion 360](#fusion-360)
     - [Licensing](#licencing)
     - [Markdown Language](#markdown)
@@ -22,9 +23,23 @@ Welcome to the JoMBot Project. In this Wiki you will find information about the 
 
 This is a project made to test a master's degree class. We are two students working on this project Jobjørn Røkenes Myren and Martin Repvik Olsbø for Western Norway University of Applied Sciences (HVL). During the test, our main goal is to build a fully functional robot arm and program it to do a test run. During the project we will also look into different challenges and elements that would appear in such a project and write down our experiences to this wiki. So, this wiki will become more of a log of the entire project, its challenges, solutions and comments on what could be taught or done in a different way. During the project we will also be testing different elements of the projects such as 3D printed plastic strength and bearings prints and write down their processes, problems and results to this wiki page.
 
+**Note:**
+
+This project was conducted with the access to a lab and other collaborators which means that we got access to any kind of tools we might need, so if you want to try out such a project for yourself remember to check if you have the tools needed to conduct it or to compensate for it if you don't have the tools necessary.
+
 [Back to the top](#jombot-wiki)
 
-### Software and computing tools
+### Tools and software
+
+During this project we used a lot of different tools, to make, record, edit, document and program everything. This is a list of most tools we used, some challenges and their solutions we ran into, how we learned to use those tools and maybe some comments on what would make it easier to learn to handle obstacles, use tools or anything regarding the listed elements.
+
+#### Overview
+
+- Fusion 360                   (Fusion)
+- Bambu Studio
+- GitHub
+- GitHub Desktop and GitKraken
+- Visual Studio Code           (VS Code)
 
 During this project we have been using multiple software and tools to make the project as easy and efficient as possible to make.
 The software's and tools we currently have used in the project this far is the following:
