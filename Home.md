@@ -1,16 +1,10 @@
 # JoMBot Wiki
 
-### Welcome
+### Content list
 
-Welcome to the JoMBot Project. In this Wiki you will find information about the project, why it exists, how it was done, by whom it was performed, difficulties and solutions from the project, tests conducted during the project and the after math for the project from the performers point of view. For more information about how to use the robot, check out the [README](https://github.com/marols27/JomBot/blob/main/README.md) file presented at the home page for the project or use the "[README](https://github.com/marols27/JomBot/blob/main/README.md)" link provided in this text.
-
-### Introduction
-
-This is a project made to test a master's degree class. We are two students working on this project Jobjørn Røkenes Myren and Martin Repvik Olsbø for Western Norway University of Applied Sciences (HVL). During the test, our main goal is to build a fully functional robot arm and program it to do a test run. During the project we will also look into different challenges and elements that would appear in such a project and write down our experiences to this wiki. So, this wiki will become more of a log of the entire project, its challenges, solutions and comments on what could be taught or done in a different way. During the project we will also be testing different elements of the projects such as 3D printed plastic strength and bearings prints and write down their processes, problems and results to this wiki page.
-
-### List of contents
-
-- [About this project](#about-this-project)
+- [Content list](#content-list)
+- [Welcome](#welcome)
+- [Introduction](introduction)
 - [Software and computing tools](#software-and-computing-tools)
     - [Fusion 360](#fusion-360)
     - [Licensing](#licencing)
@@ -18,13 +12,17 @@ This is a project made to test a master's degree class. We are two students work
 - [Tests](#tests)
     - [Stress test](#stress-test)
 
+### Welcome
 
-### About this project
-
-This project is a result of a test for a master's degree. During this project our main goal is to create a robot arm and document the learning process. We will in this documentation write down what we have learned along the way, what we had to or chose to do to make it easier to work on this project and how we the process of learning the necessary tools was and how it could be made better.
+Welcome to the JoMBot Project. In this Wiki you will find information about the project, why it exists, how it was done, by whom it was performed, difficulties and solutions from the project, tests conducted during the project and the after math for the project from the performers point of view. For more information about how to use the robot, check out the [README](https://github.com/marols27/JomBot/blob/main/README.md) file presented at the home page for the project or use the "[README](https://github.com/marols27/JomBot/blob/main/README.md)" link provided in this text.
 
 [Back to the top](#jombot-wiki)
 
+### Introduction
+
+This is a project made to test a master's degree class. We are two students working on this project Jobjørn Røkenes Myren and Martin Repvik Olsbø for Western Norway University of Applied Sciences (HVL). During the test, our main goal is to build a fully functional robot arm and program it to do a test run. During the project we will also look into different challenges and elements that would appear in such a project and write down our experiences to this wiki. So, this wiki will become more of a log of the entire project, its challenges, solutions and comments on what could be taught or done in a different way. During the project we will also be testing different elements of the projects such as 3D printed plastic strength and bearings prints and write down their processes, problems and results to this wiki page.
+
+[Back to the top](#jombot-wiki)
 
 ### Software and computing tools
 
