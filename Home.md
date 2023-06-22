@@ -6,10 +6,14 @@
 - [Welcome](#welcome)
 - [Introduction](introduction)
 - [Software and computing tools](#software-and-computing-tools)
-    - [Overview](#overview)
-    - [Fusion 360](#fusion-360)
-    - [Licensing](#licencing)
-    - [Markdown Language](#markdown)
+    - [Tools and Software Overview](#tools-and-software-overview)
+    - [Fusion 360 (Fusion)](#fusion-360)
+    - [Licensing](#licensing)
+    - [Markdown (MD)](#markdown-md)
+    - [Bambu Studio](#bambu-studio)
+    - [GitHub](#github)
+    - [GitHub Desktop and GitKraken](#github-desktop-and-gitkraken)
+    - [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
 - [Tests](#tests)
     - [Stress test](#stress-test)
 
@@ -33,26 +37,17 @@ This project was conducted with the access to a lab and other collaborators whic
 
 During this project we used a lot of different tools, to make, record, edit, document and program everything. This is a list of most tools we used, some challenges and their solutions we ran into, how we learned to use those tools and maybe some comments on what would make it easier to learn to handle obstacles, use tools or anything regarding the listed elements.
 
-#### Overview
+#### Tools and Software Overview
 
-- Fusion 360                   (Fusion)
-- Bambu Studio
-- GitHub
-- GitHub Desktop and GitKraken
-- Visual Studio Code           (VS Code)
+- [Fusion 360 (Fusion)](#fusion-360-fusion)
+- [Licensing](#licensing)
+- [Markdown (MD)](#markdown-md)
+- [Bambu Studio](#bambu-studio)
+- [GitHub](#github)
+- [GitHub Desktop and GitKraken](#github-desktop-and-gitkraken)
+- [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
 
-During this project we have been using multiple software and tools to make the project as easy and efficient as possible to make.
-The software's and tools we currently have used in the project this far is the following:
-- Fusion 360 (Fusion)            (For 3D drawing)
-- Bambu Studio                   (For slicing 3D prints)
-- GitHub                         (For organizing the project files as well of using version control)
-- GitHub Desktop and GitKraken   (For controlling Git repositories locally on computers)
-
-During the project as well as the software and tools listed above, we have also used the following [Insert word here]:
-- Project Licenses
-- Markdown (MD) language
-
-#### Fusion 360
+#### Fusion 360 (Fusion)
 
 The Fusion software was easy to get started with. If you are a student, you can upload your students' proofs and get a free student access. The software itself is easy enough to learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. You even get a final test at the end, so you are ready to do create any 3D models in Fusion.
 
@@ -64,11 +59,21 @@ Licensing a project on GitHub is easy. On the creation of a new repository, you 
 
 Here is a link to choosealicense.com: [https://choosealicense.com/](https://choosealicense.com/)
 
-#### Markdown
+#### Markdown (MD)
 
 MD language was also pretty easy to get into. To write the pages we started fairly early to get into the MD language. Upp till now we haven't used many video tutorials. But a cheat sheet we found, a GitHub template we were provided with, and some Google or Stack Overflow. The cheat sheet contains a verry detailed list of syntaxes and how to use them and also links to more information on every specific topic if the cheat sheet was not clear enough.
 
 Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat-sheet](https://www.markdownguide.org/cheat-sheet)
+
+And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https://docs.gitlab.com/ee/user/markdown.html)
+
+#### Bambu Studio
+
+#### GitHub
+
+#### GitHub Desktop and GitKraken
+
+#### Visual Studio Code (VS Code)
 
 [Back to the top](#jombot-wiki)
 
