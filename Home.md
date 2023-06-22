@@ -128,6 +128,6 @@ The bearings we used can be found at the [Autodesk Instructables (direct link)](
 After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had a required rotation.
 Here is the finished assembly:
 
-[Could not load image](https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg)
+![Could not load image](https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg)
 
 The edges were a little rough, so the bearing is not spinning friction free however, the bearing should be perfect for our needs.
