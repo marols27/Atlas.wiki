@@ -124,4 +124,4 @@ Based on the different test results we found that the Laying Down H Beam was the
 #### Bearings test
 
 For a robot arm such as this we need bearings to rotate the robots' joints, for now we are looking into some bearings premade, and edited them to suit our needs.
-The bearings we used can be found at the [Autodesk Instructables (direct link)](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) web page, which contains 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to extend the inner circle to fit another set of holes for bolts. We also resized the project overall and printed a test file.
+The bearings we used can be found at the [Autodesk Instructables (direct link)](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) web page, which contains 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to fit another set of bolts on the inner wall, resized the 3D model and printed a test file. 
