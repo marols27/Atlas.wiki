@@ -125,3 +125,9 @@ Based on the different test results we found that the Laying Down H Beam was the
 
 For a robot arm such as this we need bearings to rotate the robots' joints, for now we are looking into some bearings premade, and edited them to suit our needs.
 The bearings we used can be found at the [Autodesk Instructables (direct link)](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) web page, which contains 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to fit another set of bolts on the inner wall, resized the 3D model and printed a test file. 
+After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had a required rotation.
+Here is the finished assembly:
+
+[Could not load image](https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg)
+
+The edges were a little rough, so the bearing is not spinning friction free however, the bearing should be perfect for our needs.
