@@ -19,6 +19,7 @@
         - [About](#about)
         - [Report and process](#report-and-process)
         - [Result](#result)
+        - [Conclusion](#conclusion)
     - [Bearing test](#bearing-test)
 - [Experiences](#experiences)
     - [3D printing](#3d-printing)
@@ -96,6 +97,7 @@ During this project as with many others we conducted a few tests. These tests wh
     - [About](#about)
     - [Report and process](#report-and-process)
     - [Result](#result)
+    - [Conclusion](#conclusion)
 
 ### Stress test
 
@@ -118,15 +120,16 @@ During the printing of the beams, we encountered a couple of problems.
 
 More on the problems listed, you will find under the [3D printing](#3d-printing) header in the [Experiences](#experiences) section.
 
-Finally! The test itself consisted of a bottle of water weighing about 616 grams, the printed beams, flexible ruler, string and couple of clamps. I also used a camera with stand to take consistent poisoned pictures.
-The ruler was clamped on a table edge with most of its ruler arms hanging out of the edge of the table. I clamped the arms together using another clamp. and directly next to the ruler I now put the beams for testing, using a 3rd clamp to hold it in position. I used the rulers' marks to have somewhat of a consistent distance between the clamped down edge of the beams and the table edge. The beams had holes drilled in the end hanging out in the air from the table, these were used to tie the string and the bottle to the beams.
-
-The setup:
+The test itself consisted of a bottle of water weighing about 616 grams, the beams, a flexible ruler, string and some clamps. To document the project, we used a camera with stand to take images, and we used a table to conduct the project on.
+The ruler was clamped down to the table with one of the arms, while the rest of it the arms sticking out of the table edge. We then used another clamp to clamp together all the arms of the ruler so we could use the ruler to visualize distances. Next up we used another clamp to clamp down one end of the beam to be tested and tied the bottle of water to the other end using the drilled whole.
 
 <img src="https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg" width="50%" height="50%">
 
-Here are the images from the test in a descriptive table:
+*Image of the settup we used to test each beam.*
 
+#### Results
+
+In the following table, you see the description of what we were testing, an image of the beam without the load and an image of the beam with the load.
 
 | Cross Section Name | Beam Without Load | Beam With Load |
 | --- | --- | --- |
@@ -136,13 +139,9 @@ Here are the images from the test in a descriptive table:
 | Square Beam Standing Up Print | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print%20Loaded.JPG"> |
 | Square Donut Beam | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam%20Loaded.JPG"> |
 
-**Analysis of images:**
-
 The Square Beam Laying Down Print where already slightly bent before applying the load. But if we compare the difference in bends between the Laying Down and Standing Up Squares, there is a slight difference between the two. Where the standing up print is slightly more bent than the laying down one.
 Then when we compare the vertically printed beams, we clearly see that the beam with the biggest bend change is the normal square one. Then ranging from the biggest bend difference to the smallest:
 #2 Standing H, #3 Donut Square and #4 Lying Down H.
-
-#### Results
 
 Here is a table of ranges excluding the horizontally printed square beam print ranged by the strongest:
 | Position | Beam Name |
@@ -154,7 +153,7 @@ Here is a table of ranges excluding the horizontally printed square beam print r
 
 The horizontally printed square was not included as the difference can be applied to the other cross sections Aswell.
 
-**Conclusion:**
+#### Conclusion
 
 Based on the different test results we found that the Laying Down H Beam was the strongest cross section. To make it even stronger you could print it horizontally. Also, during this test we used no kind of optimization formulars to find the best dimensions for each cross section, we only made sure that the area of the cross section was 1 cm^2^. So, if you would make the beams even stronger you could find out the optimal thicknesses for the Square Donut Beam and the H Beam as these can also have great effect on the result.
 
