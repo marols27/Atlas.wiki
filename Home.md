@@ -104,7 +104,6 @@ The setup:
 
 Here are the images from the test in a descriptive table:
 
-<img src="" width="20%" height="20%">
 
 | Cross Section Name | Beam Without Load | Beam With Load |
 | --- | --- | --- |
@@ -149,6 +148,6 @@ The bearings we used can be found at the [Autodesk Instructables (direct link)](
 After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had a required rotation.
 Here is the finished assembly:
 
-![Could not load image](https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg)
+<img src="https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg" width="50%" height="50%">
 
-The edges were a little rough, so the bearing is not spinning friction free however, the bearing should be perfect for our needs.
+The printed bearing seems to be nice at first glance. The edges are a little rough and it does have some resistance when turning but nothing that will cause any major problem. The inner circle has a movement margin on less than 1 mm. Which means that the print is quite stable but not perfectly stable. It might have a great impact on the precision of the robot, but it might be able to stabilize the robot by using some kind of support, ore another set of bearings. **We shall evaluate the problem and make a plan if necessary to solve the problem.**
