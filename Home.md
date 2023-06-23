@@ -17,6 +17,9 @@
 - [Tests](#tests)
     - [Stress test](#stress-test)
 - [Experiences](#experiences)
+    - [3D printing](#3d-printing)
+        - [Stability Problem](#stability-problem)
+        - [Base Deformation Problem](#base-deformation-problem)
 
 ### Welcome
 
@@ -103,8 +106,12 @@ To conduct the test, we printed 4 different prints from tree cross sections. The
 <img src="https://github.com/marols27/JomBot/blob/main/images/Cross_Sections.png" width="50%" height="50%">
 *Image of the different beams and where the holes were drilled.*
 
-During the printing of the beams, we encountered a couple of problems. 
-Printing
+During the printing of the beams, we encountered a couple of problems.
+
+1. [Stability Problem](#stability-problem)
+2. [Base Deformation Problem](#base-deformation-problem)
+
+More on the problems listed, you will find under the [3D printing](#3d-printing) header in the [Experiences](#experiences) section.
 
 Finally! The test itself consisted of a bottle of water weighing about 616 grams, the printed beams, flexible ruler, string and couple of clamps. I also used a camera with stand to take consistent poisoned pictures.
 The ruler was clamped on a table edge with most of its ruler arms hanging out of the edge of the table. I clamped the arms together using another clamp. and directly next to the ruler I now put the beams for testing, using a 3rd clamp to hold it in position. I used the rulers' marks to have somewhat of a consistent distance between the clamped down edge of the beams and the table edge. The beams had holes drilled in the end hanging out in the air from the table, these were used to tie the string and the bottle to the beams.
@@ -112,7 +119,6 @@ The ruler was clamped on a table edge with most of its ruler arms hanging out of
 The setup:
 
 <img src="https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg" width="50%" height="50%">
-
 
 Here are the images from the test in a descriptive table:
 
@@ -166,4 +172,12 @@ The printed bearing seems to be nice at first glance. The edges are a little rou
 
 ### Experiences
 
+During the project we had our fear share errors and solutions, and this part lists the problems we encountered as well as how we solved them.
+
 #### 3D printing
+
+##### Stability Problem
+
+The Stability Problem had to do with tall and thin objects. As the printing is done, the printer is shaking. While the printer is sat on a table the shaking is amplified and the results can cause the print itself to tip over. To solve this problem, we decreased the printing acceleration in the advanced settings to decrease the shaking and used the raft function in the Bambu Studio slicer to stabilize the print. If you ever print a tall slim print, try to decrease the print speed and acceleration as well as reinforcing the base of the print as we did. In this case we could just use the raft function in Bambu Studio, but most slicers come with this function or setting.
+
+##### Base Deformation Problem
