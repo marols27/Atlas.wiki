@@ -16,6 +16,7 @@
     - [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
 - [Tests](#tests)
     - [Stress test](#stress-test)
+- [Experiences](#experiences)
 
 ### Welcome
 
@@ -79,20 +80,31 @@ And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https:/
 
 ### Tests
 
+During this project as with many others we conducted a few tests. These tests where all conducted out on theories or questions related to the project. This is a list of those tests and all of their documentation.
+
+#### Tests overview
+
+- [Tests overview](#tests-overview)
+- [Stress test](#stress-test)
+    - [About](#about)
+    - [Report and process](#report-and-process)
+    - [Result](#result)
+
 #### Stress test
 
-In this project we have also tested different cross sections and print rotations, to see what kind of strength we get off the material. We tested a square section, an H section and square donut section. For the square section we also tested two different printing rotations. Laying down, and risen up. We tested the 2 different rotations to also check how the rotations of the layers would affect the strength of the beams.
-Here is an image of the cross sections:
+##### About
 
-![Could not load image](https://github.com/marols27/JomBot/blob/main/images/Cross_Sections.png)
+We asked ourselves what the best cross sections for this project would be in terms for arm strength of the robot. The reasons for these questions are the strength of different cross sections, and how to optimize the strength based on a limited amount of material. We had to optimize the material to be cost efficient, reliable and strong.
 
-We also drilled holes in the beams as the black dot's marks at the image, all at the same place to easier attach loads to them using a string we also tried to drill the holes at the same distance from the cross-section edges to make the measurements more consistent.
-However, the original plan was to print the beams with holes in them, but we printed them vertically to save plastic from the support materials on the H and square donut beams. But we printed them to high with too many vibrations in the printer, so the printer never got to print the holes located at the verry top of the prints which is why we drilled them instead.
+##### Report and process
 
-There were also some problems with the prints warping on the print bed, where we for now tried to add a "brim" to the print, but it did not change the result. So far it seems to only happen with bigger prints, which have their longer sides parallel with the print bed.
-I suspect that the cause is that when the plastic is heated and printed on to the print bed it expands, and when it cools down it shrinks. On smaller builds or smaller contact surfaces to the build plate, this doesn't have much effect as the plastic won't shrink much, but on bigger prints with bigger contact to the print bed the shrinking in all the plastic has allot more to say, as the plastic at the edges will move more as the rest is shrinking.
+To conduct the test, we printed 4 different prints from tree cross sections. The cross sections we tested were a H-beam, a Donut Square-beam and two Square-beams. The two square beams had one difference, where one among them were printed vertically and the other horizontally. We also conducted the test twice on the H-beam as it has different results based on its rotations. So, we tested the H-beam standing up and lying down. In one of the two ends of the beams, we also put or drilled in wholes, with an equal distance from the end to easier tie weight to the beams. The cross sections where limited to 1 cm^2^ and the length of each beam where set to 173 mm. When planning the test, we were originally going for 15 cm but changed it to 20 cm. The 20 cm prints failed at 173 mm during the print as they tipped over. However, we decided that the quality of the 173 mm long prints was good enough lengthwise to use and printed the rest accordingly. The center of the holes drilled where positioned at the center of the beams, 17 mm from one of the ends.
 
-We also encountered problems with too tall prints if they were too thin. Not surprise though it tipped over in the middle of the printing due to the vibrations in the printer. To fix this we tried to slow down the acceleration of the machine significantly and also use the raft function in Bambu Studio. In most slicers there is a raft printing function that creates a tiny fundament at the bottom of the printed file. This greatly helps the stability of the object during the printing process.
+<img src="https://github.com/marols27/JomBot/blob/main/images/Cross_Sections.png" width="50%" height="50%">
+*Image of the different beams and where the holes were drilled.*
+
+During the printing of the beams, we encountered a couple of problems. 
+Printing
 
 Finally! The test itself consisted of a bottle of water weighing about 616 grams, the printed beams, flexible ruler, string and couple of clamps. I also used a camera with stand to take consistent poisoned pictures.
 The ruler was clamped on a table edge with most of its ruler arms hanging out of the edge of the table. I clamped the arms together using another clamp. and directly next to the ruler I now put the beams for testing, using a 3rd clamp to hold it in position. I used the rulers' marks to have somewhat of a consistent distance between the clamped down edge of the beams and the table edge. The beams had holes drilled in the end hanging out in the air from the table, these were used to tie the string and the bottle to the beams.
@@ -151,3 +163,7 @@ Here is the finished assembly:
 <img src="https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg" width="50%" height="50%">
 
 The printed bearing seems to be nice at first glance. The edges are a little rough and it does have some resistance when turning but nothing that will cause any major problem. The inner circle has a movement margin on less than 1 mm. Which means that the print is quite stable but not perfectly stable. It might have a great impact on the precision of the robot, but it might be able to stabilize the robot by using some kind of support, ore another set of bearings. **We shall evaluate the problem and make a plan if necessary to solve the problem.**
+
+### Experiences
+
+#### 3D printing
