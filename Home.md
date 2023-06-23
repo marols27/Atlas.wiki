@@ -5,9 +5,9 @@
 - [Content list](#content-list)
 - [Welcome](#welcome)
 - [Introduction](introduction)
-- [Software and computing tools](#software-and-computing-tools)
+- [Tools and software](#tools-and-software)
     - [Tools and Software Overview](#tools-and-software-overview)
-    - [Fusion 360 (Fusion)](#fusion-360)
+    - [Fusion 360 (Fusion)](#fusion-360-fusion)
     - [Licensing](#licensing)
     - [Markdown (MD)](#markdown-md)
     - [Bambu Studio](#bambu-studio)
@@ -142,6 +142,8 @@ The Square Beam Laying Down Print where already slightly bent before applying th
 Then when we compare the vertically printed beams, we clearly see that the beam with the biggest bend change is the normal square one. Then ranging from the biggest bend difference to the smallest:
 #2 Standing H, #3 Donut Square and #4 Lying Down H.
 
+#### Results
+
 Here is a table of ranges excluding the horizontally printed square beam print ranged by the strongest:
 | Position | Beam Name |
 | --- | --- |
@@ -169,6 +171,8 @@ Here is the finished assembly:
 
 The printed bearing seems to be nice at first glance. The edges are a little rough and it does have some resistance when turning but nothing that will cause any major problem. The inner circle has a movement margin on less than 1 mm. Which means that the print is quite stable but not perfectly stable. It might have a great impact on the precision of the robot, but it might be able to stabilize the robot by using some kind of support, ore another set of bearings. **We shall evaluate the problem and make a plan if necessary to solve the problem.**
 
+[Back to the top](#jombot-wiki)
+
 ## Experiences
 
 During the project we had our fear share errors and solutions, and this part lists the problems we encountered as well as how we solved them.
@@ -179,4 +183,8 @@ During the project we had our fear share errors and solutions, and this part lis
 
 The Stability Problem had to do with tall and thin objects. As the printing is done, the printer is shaking. While the printer is sat on a table the shaking is amplified and the results can cause the print itself to tip over. To solve this problem, we decreased the printing acceleration in the advanced settings to decrease the shaking and used the raft function in the Bambu Studio slicer to stabilize the print. If you ever print a tall slim print, try to decrease the print speed and acceleration as well as reinforcing the base of the print as we did. In this case we could just use the raft function in Bambu Studio, but most slicers come with this function or setting.
 
+[Back to the top](#jombot-wiki)
+
 #### Base Deformation Problem
+
+[Back to the top](#jombot-wiki)
