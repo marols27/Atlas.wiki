@@ -19,6 +19,7 @@
         - [About](#about)
         - [Report and process](#report-and-process)
         - [Result](#result)
+    - [Bearing test](#bearing-test)
 - [Experiences](#experiences)
     - [3D printing](#3d-printing)
         - [Stability Problem](#stability-problem)
