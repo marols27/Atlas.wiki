@@ -180,10 +180,12 @@ During the project we had our fear share errors and solutions, and this part lis
 
 #### Stability Problem
 
-The Stability Problem had to do with tall and thin objects. As the printing is done, the printer is shaking. While the printer is sat on a table the shaking is amplified and the results can cause the print itself to tip over. To solve this problem, we decreased the printing acceleration in the advanced settings to decrease the shaking and used the raft function in the Bambu Studio slicer to stabilize the print. If you ever print a tall slim print, try to decrease the print speed and acceleration as well as reinforcing the base of the print as we did. In this case we could just use the raft function in Bambu Studio, but most slicers come with this function or setting.
+The Stability Problem had to do with tall and thin objects. As the printing was done, the printer was shaking a lot. The printer was set on a table which amplified the shaking and resulted in the prints tipping over. To solve the problem, we decreased the acceleration of the print in the slicer software. We also made use of the slicer software's Raft function to make the print more stable. If you ever are going to print such prints, check the slicer software for the Raft function as well as the ability to decrease the acceleration.
 
 [Back to the top](#jombot-wiki)
 
 #### Base Deformation Problem
+
+The Deformation Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. For this problem we did not try much to solve as it got better for every print. But some things that we suspected to help, was the raft function in the slicer, slowing down the printing speed or increasing the duration of the printing process.
 
 [Back to the top](#jombot-wiki)
