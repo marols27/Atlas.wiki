@@ -161,14 +161,14 @@ Based on the different test results we found that the Laying Down H Beam was the
 
 ### Bearings test
 
-For a robot arm such as this we need bearings to rotate the robots' joints, for now we are looking into some bearings premade, and edited them to suit our needs.
-The bearings we used can be found at the [Autodesk Instructables (direct link)](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) web page, which contains 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to fit another set of bolts on the inner wall, resized the 3D model and printed a test file. 
-After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had a required rotation.
+For a robot arm such as this we needed bearings to rotate the robots' joints. For now, we looked into some premade bearings and edited them to suit our needs.
+We found the bearings we needed at this [Autodesk Instructables](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) page, which contained 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to fit another set of bolts on the inner wall, resized the 3D model and printed a test file. 
+After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had alternating rotation.
 Here is the finished assembly:
 
 <img src="https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg" width="50%" height="50%">
 
-The printed bearing seems to be nice at first glance. The edges are a little rough and it does have some resistance when turning but nothing that will cause any major problem. The inner circle has a movement margin on less than 1 mm. Which means that the print is quite stable but not perfectly stable. It might have a great impact on the precision of the robot, but it might be able to stabilize the robot by using some kind of support, ore another set of bearings. **We shall evaluate the problem and make a plan if necessary to solve the problem.**
+The printed bearing seemed to be nice at first glance. The edges are a little rough and it did have some resistance when turning but nothing that we thought would cause any major issues. The inner circle was not perfectly ridged, as it had a movement margin close to 1 mm. Which meant that the print was going to have some margin of inaccuracy. We thought that there where ways to stabilize the robot by using some kind of support, base or another set of bearings.
 
 [Back to the top](#jombot-wiki)
 
