@@ -2,6 +2,8 @@
  
 ## Content list
 
+<script> console.log('Hello World') </script>
+
 - [Content list](#content-list)
 - [Welcome](#welcome)
 - [Introduction](introduction)
