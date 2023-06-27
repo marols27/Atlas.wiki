@@ -1,4 +1,4 @@
-````# JoMBot Wiki
+# JoMBot Wiki
  
 ## Content list
 
