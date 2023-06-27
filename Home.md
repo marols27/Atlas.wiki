@@ -2,7 +2,6 @@
  
 ## Content list
 
-
 - [Content list](#content-list)
 - [Welcome](#welcome)
 - [Introduction](introduction)
