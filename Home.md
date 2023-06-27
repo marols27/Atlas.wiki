@@ -21,7 +21,7 @@
         - [Result](#result)
         - [Conclusion](#conclusion)
     - [Bearing test](#bearing-test)
-    - [Motor affix test] (#motor-affix-test)
+    - [Motor affix test](#motor-affix-test)
 - [Experiences](#experiences)
     - [3D printing](#3d-printing)
         - [Stability Problem](#stability-problem)
