@@ -1,5 +1,5 @@
-# JoMBot Wiki
-
+````# JoMBot Wiki
+ <script>console.log('Heisann gutta')</script>
 ## Content list
 
 - [Content list](#content-list)
