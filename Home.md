@@ -29,8 +29,6 @@
 
 ## Welcome
 
-<script> console.log('Heisann gutta')</script>
-
 Welcome to the JoMBot Project. In this Wiki you will find information about the project, why it exists, how it was done, by whom it was performed, difficulties and solutions from the project, tests conducted during the project and the after math for the project from the performers point of view. For more information about how to use the robot, check out the [README](https://github.com/marols27/JomBot/blob/main/README.md) file presented at the home page for the project or use the "[README](https://github.com/marols27/JomBot/blob/main/README.md)" link provided in this text.
 
 [Back to the top](#jombot-wiki)
