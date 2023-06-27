@@ -21,6 +21,7 @@
         - [Result](#result)
         - [Conclusion](#conclusion)
     - [Bearing test](#bearing-test)
+    - [Motor Affix test] (#Motor-affix-test)
 - [Experiences](#experiences)
     - [3D printing](#3d-printing)
         - [Stability Problem](#stability-problem)
@@ -172,9 +173,9 @@ The printed bearing seemed to be nice at first glance. The edges are a little ro
 
 [Back to the top](#jombot-wiki)
 
-### Engine affix test
+### Motor affix test
 
-In order to securely mount the engine, we identified the need for an affix that could be attached to the socket. To address this requirement, we opted to develop our own solution utilizing Fusion360, a design software.
+In order to securely mount the motor, we identified the need for an affix that could be attached to the socket. To address this requirement, we opted to develop our own solution utilizing Fusion360, a design software.
 
 During the initial test, it became evident that we had misjudged the positioning of the screw holes by a significant margin. Additionally, the affix shell proved to be too thin and lacked the necessary sturdiness. In response to these challenges, we took corrective measures by reassessing the screw hole positions and increasing the thickness of the shell from 1mm to 2mm.
 
@@ -182,7 +183,7 @@ Subsequently, the second test yielded improved results, although the screw holes
 
 In the third test, we succeeded in connecting the engine using two screws, but the remaining two screws were approximately 0.5mm off, rendering it impossible to securely fasten them.
 
-Finally, in the fourth and final test, we achieved the desired outcome, as all four screws aligned properly with the design, firmly affixing the engine with minimal movement.
+Finally, in the fourth and final test, we achieved the desired outcome, as all four screws aligned properly with the design, firmly affixing the motor with minimal movement.
 
 [Back to the top](#jombot-wiki)
 
