@@ -29,7 +29,7 @@
 
 ## Welcome
 
-Welcome to the JoMBot Project. In this Wiki you can read about the JooMBot project, why it was done, how it was done, by whom it was done, challenges and solutions, tests and test results, and project results. For more information about using the robot and how to program it, check the [README](https://github.com/marols27/JomBot/blob/main/README.md) page.
+Welcome to the JoMBot Project. In this Wiki you can read about the JoMBot project, why it was done, how it was done, by whom it was done, challenges and solutions, tests and test results, and project results. For more information about using the robot and how to program it, check the [README](https://github.com/marols27/JomBot/blob/main/README.md) page.
 
 [Back to the top](#jombot-wiki)
 
