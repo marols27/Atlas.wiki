@@ -29,13 +29,13 @@
 
 ## Welcome
 
-Welcome to the JoMBot Project. In this Wiki you will find information about the project, why it exists, how it was done, by whom it was performed, difficulties and solutions from the project, tests conducted during the project and the after math for the project from the performers point of view. For more information about how to use the robot, check out the [README](https://github.com/marols27/JomBot/blob/main/README.md) file presented at the home page for the project or use the "[README](https://github.com/marols27/JomBot/blob/main/README.md)" link provided in this text.
+Welcome to the JoMBot Project. In this Wiki you can read about the JooMBot project, why it was done, how it was done, by whom it was done, challenges and solutions, tests and test results, and project results. For more information about using the robot and how to program it, check the [README](https://github.com/marols27/JomBot/blob/main/README.md) page.
 
 [Back to the top](#jombot-wiki)
 
 ## Introduction
 
-This is a project made to test a master's degree class. We are two students working on this project Jobjørn Røkenes Myren and Martin Repvik Olsbø for [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/). During the test, our main goal is to build a fully functional robot arm and program it to do a test run. During the project we will also look into different challenges and elements that would appear in such a project and write down our experiences to this wiki. So, this wiki will become more of a log of the entire project, its challenges, solutions and comments on what could be taught or done in a different way. During the project we will also be testing different elements of the projects such as 3D printed plastic strength and bearings prints and write down their processes, problems and results to this wiki page.
+The JoMBot project was made to test a master's degree class. We were two summer students working on this project together (Jobjørn Røkenes Myren and Martin Repvik Olsbø) for the [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/). During the project, our main goal was to build a fully functional robot arm and program it to do a test run. Also, we looked into different challenges and elements to this project and wrote down our experiences to this wiki. So, this wiki was more of a log of the entire project, its challenges, solutions, and comments on what could be done in a different way. We also tested the different elements of the projects such as 3D printed plastic strength and printed bearings and wrote down their processes, problems and results to this wiki page.
 
 **Note:**
 
