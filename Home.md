@@ -20,7 +20,7 @@
         - [Report and process](#report-and-process)
         - [Result](#result)
         - [Conclusion](#conclusion)
-    - [Bearing test](#bearing-test)
+    - [Bearings test](#bearings-test)
     - [Motor affix test](#motor-affix-test)
 - [Experiences](#experiences)
     - [3D printing](#3d-printing)
@@ -204,3 +204,7 @@ The Stability Problem had to do with tall and thin objects. As the printing was 
 The Deformation Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. For this problem we did not try much to solve as it got better for every print. But some things that we suspected to help, was the raft function in the slicer, slowing down the printing speed or increasing the duration of the printing process.
 
 [Back to the top](#jombot-wiki)
+
+
+
+<canvas tabindex="0" data-viewer-canvas="true" width="1097" height="865" style="width: 878px; height: 692px; cursor: url(&quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAMAAADXqc3KAAAAt1BMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8AAAAzMzP6+vri4uISEhKKioqtra2dnZ2EhIR9fX10dHRkZGQdHR3t7e3Hx8e5ubm1tbWoqKhWVlZKSko4ODgICAjv7+/o6OjMzMyxsbFOTk4pKSkXFxcEBAT29vbW1tZ6enpISEgLCwvhzeX+AAAAGXRSTlMANRO0nHRJHfnskIxQRKh89syDVwTWZjEJxPFEswAAAOFJREFUKM+1j+lygkAQhIflEAJe0Rw9u4CCeKKoSTTX+z9XoMJWWeX+ssrvZ3f19DQ5zOw/0DUMQPlmQ72bE2adBp8/Rp3CQUi3ILx+bxj4fjDs9T1Bmo6bbPPN8aDU4bjJt4nb+de789kSFyxn826jW3ICLNZZKU8nWWbrBTCRVm04U8TpjquRFf1Go0d7l8aYOrUR7FGEFr1S9LGymwthgX2gE/Kl0cHPOtF2xOWZ5QpIC93RflW4InkDoPRXesd5LJIMQPzV7tCMa7f6BvhJL79AVDmYTNQ1NhnxbI/uwB8H5Bjd4zQPBAAAAABJRU5ErkJggg==&quot;), auto;"></canvas>
