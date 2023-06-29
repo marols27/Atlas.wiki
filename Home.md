@@ -35,7 +35,9 @@ Welcome to the JoMBot Project. In this Wiki you can read about the JoMBot projec
 
 ## Introduction
 
-The JoMBot project was made to test a master's degree class. We were two summer students working on this project together (Jobjørn Røkenes Myren and Martin Repvik Olsbø) for the [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/). During the project, our main goal was to build a fully functional robot arm and program it to do a test run. Also, we looked into different challenges and elements to this project and wrote down our experiences to this wiki. So, this wiki was more of a log of the entire project, its challenges, solutions, and comments on what could be done in a different way. We also tested the different elements of the projects such as 3D printed plastic strength and printed bearings and wrote down their processes, problems and results to this wiki page.
+The JoMBot project was made to test a master's degree class. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together for the [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/). During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges and elements to this project and wrote down our experiences to this wiki. 
+
+So, this wiki was more of a log of the entire project, its challenges, its solutions, and our comments on what and how elements of this project could be done better. We also tested different elements of the projects such as 3D printed plastic strength and printed bearings, and wrote down their processes, problems, and results to this wiki page.
 
 **Note:**
 
