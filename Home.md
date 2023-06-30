@@ -41,7 +41,7 @@ So, this wiki was more of a log of the entire project, its challenges, its solut
 
 **Note:**
 
-This project was conducted with the access to a lab and other collaborators which means that we got access to any kind of tools we might need, so if you want to try out such a project for yourself remember to check if you have the tools needed to conduct it or to compensate for it if you don't have the tools necessary.
+This project was conducted with access to a lab, and width the help from other collaborators which means that we got access to any kind of tools we might need. So, if you want to try out such a project for yourself, remember to check if you have the tools and recourses required to conduct it.
 
 [Back to the top](#jombot-wiki)
 
