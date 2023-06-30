@@ -1,31 +1,4 @@
 # JoMBot Wiki
- 
-## Content list
-
-- [Content list](#content-list)
-- [Welcome](#welcome)
-- [Introduction](introduction)
-- [Tools and software](#tools-and-software)
-    - [Tools and Software Overview](#tools-and-software-overview)
-    - [Fusion 360 (Fusion)](#fusion-360-fusion)
-    - [Licensing](#licensing)
-    - [Markdown (MD)](#markdown-md)
-    - [Bambu Studio](#bambu-studio)
-    - [GitHub](#github)
-    - [GitHub Desktop and GitKraken](#github-desktop-and-gitkraken)
-    - [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
-- [Tests](#tests)
-    - [Stress test](#stress-test)
-        - [About](#about)
-        - [Report and process](#report-and-process)
-        - [Result](#result)
-        - [Conclusion](#conclusion)
-    - [Bearings test](#bearings-test)
-    - [Motor affix test](#motor-affix-test)
-- [Experiences](#experiences)
-    - [3D printing](#3d-printing)
-        - [Stability Problem](#stability-problem)
-        - [Base Deformation Problem](#base-deformation-problem)
 
 ## Welcome
 
