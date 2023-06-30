@@ -20,7 +20,7 @@ This project was conducted with access to a lab, and width the help from other c
 
 ## Tools and software
 
-During this project we used a lot of different tools, to make, record, edit, document and program everything. This is a list of most tools we used, some challenges and their solutions we ran into, how we learned to use those tools and maybe some comments on what would make it easier to learn to handle obstacles, use tools or anything regarding the listed elements.
+During the JoMBot project, we used different tools for drawing, printing, programming, and documenting. In this list we have included some of the tools, how the learning process was, and recommendations for others to easier learn to use these tools.
 
 ### Tools and Software Overview
 
@@ -34,13 +34,29 @@ During this project we used a lot of different tools, to make, record, edit, doc
 
 ### Fusion 360 (Fusion)
 
-The Fusion software was easy to get started with. If you are a student, you can upload your students' proofs and get a free student access. The software itself is easy enough to learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. You even get a final test at the end, so you are ready to do create any 3D models in Fusion.
+Fusion is a 3D drawing software. We used Fusion to model prints, assemble them virtually, render them and to easier plan the robot's functionality.
+The Fusion software was easy to get started with. We were both students during the summer project, so we got access to the Fusion software through student licenses. The software itself is easy enough to install and learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. At the end of the course, you get to test yourself in some sort of final test, to see if you remember the most important elements of Fusion. After using the course, we were able to immediately start drawing and planning the physical form of the robot. So, after using the 90-minute course, you should have most knowledge needed to take on any 3D drawing project no matter the size.
 
 Here is a link to the 90 min course: [https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
 
+### Bambu Studio
+
+Bambu Studio is a slicing software for printing with Bambu printers. We used Bambu Studio alongside with Fusion to create, slice, and print the parts for the robot. If you have used a slicing software before, it is easy to get into. But if you do not have any experience with 3D printing at all, we recommend that you try a couple of smaller prints first where you have to use the different options like changing the speed, temperature, support settings infill, raft setting, advanced settings and any other settings that would affect the print.
+
+### GitHub
+
+GitHub is our place of documentation and version control of any documents, codes, or files that we used for this project except for the Fusion files. GitHub is an online Git controller where Git is a version controller for projects. We use GitHub because it is web hosted, is free, makes coding new features for a project easier to handle, and is a good way to store the project with access for anyone interested.
+
+### GitHub Desktop and GitKraken
+
+GitKraken is a computer local Git controller, from which you can clone a remote repository from any Git providers such as GitHub to your local device and manage or work on your project on your desktop using preferred tools and software to later upload your changes through the controller. Alternatively, you can use similar controller applications such as GitHub Desktop or Visual Studio Code (VS Code) with the GitHub extension installed based on your preferences.
+During this project we used a mix of different solutions to best suit our workflow. One of us used the GitKraken app to as a local Git controller and VS Code to edit the project files. As the other one used only VS Code to do both.
+The only differences between the different methods of using a local Git controller is how advanced and easy to use they are. For example, in most cases you use a command line to clone, pull and push updates in the VS Code workflow directly in the VS Code editor, whereas if you are using GitKraken you get a visual controller to manage your Git repository as well as you can open and validate a merge request locally on your computer.
+
 ### Licensing
 
-Licensing a project on GitHub is easy. On the creation of a new repository, you can easily add a license template of your needs. If you created your repository without the license file, you can still just create a new file on GitHub directly and add in the license pallet of your choice. If you have difficulties with picking the license, we found this webpage choosalicense.com that helps you choose between multiple licenses based on your needs as well as explain to you why it is a good idea to have a license included.
+When you make a new project, we recommend using a license for your project. This way if anyone ever want to copy and use your project, they have to follow certain rules for using and redistributing copies of the software.
+Licensing a project on GitHub was easy. On the creation of a new repository, in the creation form you get asked if you want to include a variety of license templates. We had no idea what a license was and why we would even choose to use a license, so we skipped this step. Since we created our repository without the license file, we had to create a new file manually but even in the new file editor you had a list of different licenses you could just use. We had difficulties with picking the license as we didn't quite know what to choose. So, we found this webpage [choosalicense.com](https://choosealicense.com/) that helped us choose between multiple licenses based on our needs and viewed every term, conditions, and restrictions associated with the licenses. We also found a page containing information about why it is a verry good idea to license your project or repository.
 
 Here is a link to choosealicense.com: [https://choosealicense.com/](https://choosealicense.com/)
 
@@ -51,12 +67,6 @@ MD language was also pretty easy to get into. To write the pages we started fair
 Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat-sheet](https://www.markdownguide.org/cheat-sheet)
 
 And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https://docs.gitlab.com/ee/user/markdown.html)
-
-### Bambu Studio
-
-### GitHub
-
-### GitHub Desktop and GitKraken
 
 ### Visual Studio Code (VS Code)
 
