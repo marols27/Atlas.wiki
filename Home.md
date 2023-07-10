@@ -170,6 +170,22 @@ In the third test, we succeeded in connecting the engine using two screws, but t
 
 Finally, in the fourth and final test, we achieved the desired outcome, as all four screws aligned properly with the design, firmly affixing the motor with minimal movement.
 
+### Test printing the robotarm socket
+
+We have chosen a socket design that incorporates a pulley system in which a smaller cog is connected to the motor, providing power to a larger cog responsible for rotating the arm. This configuration enhances the mechanical arrangement by increasing its power output, albeit at the expense of reduced rotational speeds.
+
+To secure the motor to the socket, we utilized the previously tested motor affix component. Additionally, to ensure the stability and proper functioning of the larger cog component, we opted to incorporate a small bearing at the bottom of the socket. This bearing facilitates the connection between the cog and the socket, while two larger bearings are employed to enhance overall stability and performance.
+
+Upon printing the prototype, we promptly encountered several critical design errors. Firstly, we had utilized a 100% infill percentage, leading to warping of the print's sides due to material shrinkage. Our attempt to mitigate this issue by incorporating supports beneath the print may have inadvertently exacerbated the deformation.
+
+Additionally, we observed that the presence of a wall around the affix hindered the insertion of screws necessary to secure the motor to the affix. Furthermore, the hole intended for accommodating the small bearing proved to be 1mm too wide, resulting in an improper fit of the bearing.
+
+Another concern raised pertains to the insufficiency of flexibility in the affix component, making it challenging to precisely achieve the desired distance between the two cogs.
+
+Overall, these issues necessitate improvements in order to rectify the aforementioned design flaws.
+
+
+
 [Back to the top](#jombot-wiki)
 
 ## Experiences
