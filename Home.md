@@ -33,6 +33,8 @@ During the JoMBot project, we used different tools for drawing, printing, progra
 - [GitHub](#github)
 - [GitHub Desktop and GitKraken](#github-desktop-and-gitkraken)
 - [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
+- [Python](#python)
+    - [Adatools](#adatools)
 
 ### Fusion 360 (Fusion)
 
@@ -71,6 +73,18 @@ Here is a link to the markdown cheat sheet: [https://www.markdownguide.org/cheat
 And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https://docs.gitlab.com/ee/user/markdown.html)
 
 ### Visual Studio Code (VS Code)
+
+[Back to the top](#jombot-wiki)
+
+### Python
+
+During this project we used Python as our main programming language. We used Python to program the robot itself, and for calculating different aspects of the robot projects, such as the kinematic structure.
+
+[Back to the top](#jombot-wiki)
+
+#### Adatools
+
+Adatools is a Python library we used to design the kinematic structure of the robot, to visualize it virtually before we made most of the parts.
 
 [Back to the top](#jombot-wiki)
 
