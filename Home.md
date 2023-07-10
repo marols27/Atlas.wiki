@@ -150,8 +150,9 @@ Based on the different test results we found that the Laying Down H Beam was the
 For a robot arm such as this we needed bearings to rotate the robots' joints. For now, we looked into some premade bearings and edited them to suit our needs.
 We found the bearings we needed at this [Autodesk Instructables](https://www.instructables.com/Create-a-Parametric-3d-printable-Slew-Bearing-With/) page, which contained 2 versions of the files. We chose the newest one as it was more reliable than the older one. We modified it to fit another set of bolts on the inner wall, resized the 3D model and printed a test file. 
 After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had alternating rotation.
-Here is the finished assembly:
+Here is the Fusion 360 file and the finished assembly:
 
+<iframe src="https://myhub.autodesk360.com/ue2dcf049/shares/public/SHd38bfQT1fb47330c9936179994d398ac3c?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 <img src="https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg" width="50%" height="50%">
 
 The printed bearing seemed to be nice at first glance. The edges are a little rough and it did have some resistance when turning but nothing that we thought would cause any major issues. The inner circle was not perfectly ridged, as it had a movement margin close to 1 mm. Which meant that the print was going to have some margin of inaccuracy. We thought that there where ways to stabilize the robot by using some kind of support, base or another set of bearings.
