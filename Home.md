@@ -39,8 +39,10 @@ During the JoMBot project, we used different tools for drawing, printing, progra
 
 Fusion is a 3D drawing software. We used Fusion to model prints, assemble them virtually, render them and to easier plan the robot's functionality.
 The Fusion software was easy to get started with. We were both students during the summer project, so we got access to the Fusion software through student licenses. The software itself is easy enough to install and learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. At the end of the course, you get to test yourself in some sort of final test, to see if you remember the most important elements of Fusion. After using the course, we were able to immediately start drawing and planning the physical form of the robot. So, after using the 90-minute course, you should have most knowledge needed to take on any 3D drawing project no matter the size.
+Later on, we learned that you could create custom parameters in Fusion which makes it easier to adjust a component's dimensions. We found this feature extremely helpful as you can adjust anything you have already made at any point during a build. While you are creating a sketch or drawing you can also project silhouettes or features of a body or component to the sketch. More about these useful functions is provided by another course link below.
 
 Here is a link to the 90 min course: [https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
+Here is a course to the helpful features course: [https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching](https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching)
 
 ### Bambu Studio
 
@@ -215,6 +217,10 @@ With the socket ready for testing, we prepared the Dynamixel Wizard 2.0 software
 ## Experiences
 
 During the project we had our fear share errors and solutions, and this part lists the problems we encountered as well as how we solved them.
+
+### Fusion 360
+
+The process of building the robot can be divided into 2 parts one physical, and one virtual in Fusion. When we started out, we were both fairly new to drawing and designing anything in fusion. We learned to create user parameters that helped us adjust component features at any point of time easily. We made most of the components as separate parts, and loaded them in to a main file to assemble them later. However, it is what we should have done in stead whas to discuss a midpoint or a half vay point on the robot, such that we devided the robot into two sections that would devide the works between the two workers. This way we could discuss how we would like the mid part of the robot to be structured, and then build our own separate assemblies in two different files. If you are multiple people you could devide the robot into arms and let everyone work on their own arm assembly. Of course you would have tio discuss cable management, and other assets like the build. Then when all of the arm assemblies or the sub assemblies where done you could just assemble the compleete robot when done. And during this project we almost each component in their own separate file, to then later assemble them into one main file, but by creating bigger assemblies, you could save a lot more time and make the project a lot simpler for yourself and your team.
 
 ### 3D printing
 
