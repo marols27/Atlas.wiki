@@ -86,7 +86,7 @@ During this project we used Python as our main programming language. We used Pyt
 Adatools is a Python library we used to design the kinematic structure of the robot, to visualize it virtually before we made most of the parts.
 
 [Back to the top](#jombot-wiki)
-#### Dynamixel Wizard 2.0
+### Dynamixel Wizard 2.0
 
 The Dynamixel Wizard 2.0 software serves the purpose of connecting to and initializing the Dynamixel motors that we are utilizing for the robot's limbs.
 [Back to the top](#jombot-wiki)
