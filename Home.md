@@ -198,6 +198,9 @@ Another concern raised pertains to the insufficiency of flexibility in the affix
 
 Overall, these issues necessitate improvements in order to rectify the aforementioned design flaws.
 
+### Testing the motorfunction of the socket
+With the socket ready for testing, we prepared the Dynamixel Wizard 2.0 software. This software helps us detect the hardware and send instructions to the motor. We then gave some rotation instructions to see if the cog configuration would yield the desired result. However, the first time around, the distance between them was a bit too short, so we adjusted the motor a few millimeters away. The result was a robot arm socket that worked as intended.
+
 
 
 [Back to the top](#jombot-wiki)
