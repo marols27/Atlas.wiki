@@ -233,7 +233,7 @@ The Deformation Problem had to width the base of a print. When the area in conta
 
 [Back to the top](#jombot-wiki)
 
-### Preventing and handeling designflaws
+#### Enhancing Design Precision and Effective Flaw Management in Robotics
 
 During the process of designing and printing parts for the JoMbot, we have realized the crucial importance of accurate measurements and design decisions. We encountered both obvious and less obvious design flaws that necessitated reprinting or post-modification. These flaws resulted in not only wasted plastic but, more significantly, wasted time. To enhance the efficiency of the process, we recognized the need for greater precision during this phase. However, we also acknowledged the necessity of maintaining an open mind and flexibility to address any unforeseen flaws that may arise.
 
