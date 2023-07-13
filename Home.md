@@ -33,6 +33,7 @@ During the JoMBot project, we used different tools for drawing, printing, progra
 - [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
 - [Python](#python)
     - [Adatools](#adatools)
+- [Dynamixel Wizard 2.0](#dynamixel-wizard-2.0)
 
 ### Fusion 360 (Fusion)
 
