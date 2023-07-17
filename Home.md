@@ -34,6 +34,7 @@ During the JoMBot project, we used different tools for drawing, printing, progra
 - [Python](#python)
     - [Adatools](#adatools)
 - [Dynamixel Wizard 2.0](#dynamixel-wizard-2.0)
+- [Heat Inserts](#heat-inserts)
 
 ### Fusion 360 (Fusion)
 
@@ -90,10 +91,19 @@ During this project we used Python as our main programming language. We used Pyt
 Adatools is a Python library we used to design the kinematic structure of the robot, to visualize it virtually before we made most of the parts.
 
 [Back to the top](#jombot-wiki)
+
 ### Dynamixel Wizard 2.0
 
 The Dynamixel Wizard 2.0 software serves the purpose of connecting to and initializing the Dynamixel motors that we are utilizing for the robot's limbs.
+
 [Back to the top](#jombot-wiki)
+
+### Heat Inserts
+
+Heat inserts most of the robot parts are just 3D printed peace's that were screwed together by some screws, but in certain cases we could not use screws alone, in those cases we used either nuts or heat inserts. Heat inserts are screw hole mounts that you can melt into your 3D prints by heating them up. 
+In some cases, we had difficulties with just tightening the screws to the bear plastic, so we solved this by using heat inserts.
+
+If you are going to try to attempt a heat insertion. We recommend that you do a couple of test prints first to test the best size of the insert holes and to get a better feel for the insertion process. When we made our inserts, we first tried to use a soldering iron without any tip attached. The surface of the soldering iron was then completely flat, and the thought was to then try to push the inserts as straight down as possible with the flat surface. The problem was that the surface was bigger than the inserts itself, and it was not easy to control the direction of which the insert was flowing with just a flat surface of the soldering iron. So, we attached one of the bolts' soldering tips with a cone like shape and inserted the rest with a little bit more control. For this project we like stated we used a soldering iron, but you can find tools to easier help you make better heat inserts. You can find soldering tips that are shaped to perfectly fit the insertions for better control during the insertion process, and there is even heat insert press tools out there to help you guide the insertions perfectly. And if you don't have the economy or just don't want to get the high-end tools for a tiny print job insertion, you can also get away with just a normal soldering iron and some practice.
 
 ## Tests
 
