@@ -18,11 +18,11 @@ This project was conducted with access to a lab, and width the help from other c
 
 [Back to the top](#jombot-wiki)
 
-## Tools and software
+## Tools, Software, and Experiences
 
-During the JoMBot project, we used different tools for drawing, printing, programming, and documenting. In this list we have included some of the tools, how the learning process was, and recommendations for others to easier learn to use these tools.
+During the JoMBot project, we used many different tools for drawing, printing, programming, and documenting the robot arm. In this list we have included some of the tools, what the tools are, how we proceeded to learn some of the tools, and recommendations for others to use the tools.
 
-### Tools and Software Overview
+### Tools, Software, and Experiences Overview
 
 - [Fusion 360 (Fusion)](#fusion-360-fusion)
 - [Licensing](#licensing)
@@ -38,14 +38,24 @@ During the JoMBot project, we used different tools for drawing, printing, progra
 
 ### Fusion 360 (Fusion)
 
-Fusion is a 3D drawing software. We used Fusion to model prints, assemble them virtually, render them and to easier plan the robot's functionality.
-The Fusion software was easy to get started with. We were both students during the summer project, so we got access to the Fusion software through student licenses. The software itself is easy enough to install and learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. At the end of the course, you get to test yourself in some sort of final test, to see if you remember the most important elements of Fusion. After using the course, we were able to immediately start drawing and planning the physical form of the robot. So, after using the 90-minute course, you should have most knowledge needed to take on any 3D drawing project no matter the size.
+Fusion is a 3D drawing software. We used Fusion to model prints, assemble them virtually, and visualize the robot before using recourses to make it.
+The Fusion software was easy to get started with. We were both students during the summer project, so we got access to the Fusion software through student licenses. The software itself is easy enough to install and learn as the AutoCAD site contains a 90-minute course with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. At the end of the course, you get to test yourself in some sort of final test, to see if you remember the most important elements of Fusion. After using the course, we were able to immediately start drawing and planning the physical form of the robot.
 
-Later on, we learned that you could create custom parameters in Fusion which makes it easier to adjust a component's dimensions and features. We found this feature extremely helpful as you can adjust anything you have already made at any point during a build. While you are creating a sketch or drawing you can also project silhouettes or features of a body or component to the sketch. More about these useful functions is provided by another course link below.
+If you are taking on any kind of project where you will use 3D drawing, we strongly recommend that you take the 90-minute course as it takes just about 90 minutes, but when you are done you have such good experiences and knowledge with fusion already that you almost effortlessly create any kind of 3D assembly you might need.
 
 Here is a link to the 90 min course: [https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes)
 
-Here is a course to the helpful features course: [https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching](https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching)
+
+Later on, we learned that you could create custom parameters in Fusion which makes it easier to adjust a component's dimensions and features. We found this feature extremely helpful as you can adjust anything you have already made at any point during a build. While you are creating a sketch or drawing you can also project silhouettes or features of a body or component to the sketch. More about these useful functions is provided by another course link below.
+
+Here is a link to the helpful features course: [https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching](https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching)
+
+
+Drawing and designing the robot in Fusion became easier as we worked width Fusion and used different courses to better help us design projects. 
+When we started out, we were both fairly new to drawing and designing anything in Fusion. We learned to create user parameters that helped us adjust component features at any point of time easily instead of redesigning the whole component. We made most of the components as separate parts and loaded them into a main file to assemble them later. However, what we should have done instead was to discuss a midpoint or a halfway point on the robot, such that we divided the robot into two sections and give a section to each of the collaborators. This way we could discuss how we would like the joint part of the robot to be structured, and then build our own separate assemblies between in two different files to save time and keep the project more compact. If you are multiple people, you could divide the robot into arms and let everyone work on their own arm assembly. Of course, you would have to discuss cable management, and other assets like the build. Then when all of the arm assemblies or the sub-assemblies where done you could just assemble the complete robot when done. And during this project we almost each component in their own separate file, to then later assemble them into one main file, but by creating bigger assemblies, you could save a lot more time and make the project a lot simpler for yourself and your team.
+
+
+Also, if you are working around an already physical existing component or assembly, try to check the internet and provider for 3D model files that you can implement to your project in fusion. Implementing already existing 3D drawings directly from the manufacturer or even a 3D model that already exists will save you time from measuring everything by hand, and help you create new components around the already existing components in Fusion. Using features such as "Project / Include" while sketching can save you lots of time.
 
 ### Bambu Studio
 
@@ -231,14 +241,6 @@ With the socket ready for testing, we prepared the Dynamixel Wizard 2.0 software
 ## Experiences
 
 During the project we had our fear share errors and solutions, and this part lists the problems we encountered as well as how we solved them.
-
-### Fusion 360
-
-Drawing and designing the robot in Fusion became easier as we worked width Fusion and used different courses to better help us design projects. 
-When we started out, we were both fairly new to drawing and designing anything in Fusion. We learned to create user parameters that helped us adjust component features at any point of time easily instead of redesigning the whole component. We made most of the components as separate parts and loaded them into a main file to assemble them later. However, what we should have done instead was to discuss a midpoint or a halfway point on the robot, such that we divided the robot into two sections and give a section to each of the collaborators. This way we could discuss how we would like the joint part of the robot to be structured, and then build our own separate assemblies between in two different files to save time and keep the project more compact. If you are multiple people, you could divide the robot into arms and let everyone work on their own arm assembly. Of course, you would have to discuss cable management, and other assets like the build. Then when all of the arm assemblies or the sub-assemblies where done you could just assemble the complete robot when done. And during this project we almost each component in their own separate file, to then later assemble them into one main file, but by creating bigger assemblies, you could save a lot more time and make the project a lot simpler for yourself and your team.
-
-Also, if you are working around an already physical existing component or assembly, try to check the internet and provider for 3D model files that you can implement to your project in fusion. Implementing already existing 3D drawings directly from the manufacturer or even a 3D model that already exists will save you time from measuring everything by hand, and help you create new components around the already existing components in Fusion. Using features such as "Project / Include" while sketching can save you lots of time.
-
 
 ### 3D printing
 
