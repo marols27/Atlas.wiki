@@ -105,6 +105,8 @@ In some cases, we had difficulties with just tightening the screws to the bear p
 
 If you are going to try to attempt a heat insertion. We recommend that you do a couple of test prints first to test the best size of the insert holes and to get a better feel for the insertion process. When we made our inserts, we first tried to use a soldering iron without any tip attached. The surface of the soldering iron was then completely flat, and the thought was to then try to push the inserts as straight down as possible with the flat surface. The problem was that the surface was bigger than the inserts itself, and it was not easy to control the direction of which the insert was flowing with just a flat surface of the soldering iron. So, we attached one of the bolts' soldering tips with a cone like shape and inserted the rest with a little bit more control. For this project we like stated we used a soldering iron, but you can find tools to easier help you make better heat inserts. You can find soldering tips that are shaped to perfectly fit the insertions for better control during the insertion process, and there is even heat insert press tools out there to help you guide the insertions perfectly. And if you don't have the economy or just don't want to get the high-end tools for a tiny print job insertion, you can also get away with just a normal soldering iron and some practice.
 
+[Back to the top](#jombot-wiki)
+
 ## Tests
 
 During this project as with many others we conducted a few tests. These tests where all conducted out on theories or questions related to the project. This is a list of those tests and all of their documentation.
