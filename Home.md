@@ -2,25 +2,23 @@
 
 ## Welcome
 
-Welcome to the JoMBot Project. In this Wiki you can read about the JoMBot project, why it was done, how it was done, by whom it was done, the challenges and solutions, tests and test results, and project results. For more information about using the robot and how to program it, check the [README](https://github.com/marols27/JomBot/blob/main/README.md) page.
-
-[Back to the top](#jombot-wiki)
+Welcome to the JoMBot Project. In this Wiki you can read about the JoMBot project, why, how, and by whom it was performed, challenges, experiences, tests, results, tools, and software we used. For more information about using the robot and how to program it, check out the [README](https://github.com/marols27/JomBot/blob/main/README.md) page.
 
 ## Introduction
 
-The JoMBot project was made to test a master's degree class. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together for the [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/). During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges and elements to this project and wrote down our experiences to this wiki. 
+The JoMBot project was made to test a master's degree class for [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/) and [HVL Robotics](https://www.hvl.no/en/research/group/robotics/), to look for difficulties and provide the school width recommendations on how they could make the class more effective. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together during the summer of 2023. During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges, tools, and software to this project and wrote down our experiences to this wiki. 
 
-So, this wiki was more of a log of the entire project, its challenges, its solutions, and our comments on what and how elements of this project could be done better. We also tested different elements of the projects such as 3D printed plastic strength and printed bearings, and wrote down their processes, problems, and results to this wiki page.
+So, this wiki page will serve as a log of the entire project, as well as a list of different articles about everything we learned about different tools, software and aspects of the project. You will find articles on a couple of tests we performed such as stressing 3D prints with plastic and tests on a 3D printed bearing and you will find articles about building a robot arm itself.
 
 **Note:**
 
-This project was conducted with access to a lab, and width the help from other collaborators which means that we got access to any kind of tools we might need. So, if you want to try out such a project for yourself, remember to check if you have the tools and recourses required to conduct it.
+This project was conducted with access to a lab, and width the help from other collaborators which means that we got access to any kind of tools we might need. So, if you want to try out such a project for yourself, remember to check if you have the tools and recourses required to make it.
 
 [Back to the top](#jombot-wiki)
 
 ## Tools, Software, and Experiences
 
-During the JoMBot project, we used many different tools for drawing, printing, programming, and documenting the robot arm. In this list we have included some of the tools, what the tools are, how we proceeded to learn some of the tools, and recommendations for others to use the tools.
+During the JoMBot project, we used many different tools for drawing, printing, programming, and documenting the robot arm. In this list we have included many of the tools we used and provided information about what kind of tools they are, why we used them, how we learned to use some of the tools, and recommendations and experiences for others to use the tools. For an overview on the different tools we used, see the [Tools, Software, and Experiences Overview](#tools-software-and-experiences-overwview) down below.
 
 ### Tools, Software, and Experiences Overview
 
@@ -37,6 +35,13 @@ During the JoMBot project, we used many different tools for drawing, printing, p
 - [Heat Inserts](#heat-inserts)
 
 ### Fusion 360 (Fusion)
+
+#### About
+
+Fusion is a 3D drawing software provided by Autodesk. Autodesk provides multiple software tools for 3D drawing and other kinds of drawings if you are interested in more of Autodesk's tools check out their [product site](https://www.autodesk.com/products) or visit their [main website](https://www.autodesk.com/). Fusion provides you with lots of different options to draw, model, sketch, render, and visualize any 3D project you might want to make. Fusion also provides you with import options that you can import drawings and objects from other software's such as Inventor and AutoCAD as well as the ability to export 3D objects to other applications or 3D printer software's such as Bambu Studio that we are using for this project. More info about our use of [Bambu Studio](#bambu-studio) in its own article further down.
+
+
+# EDIT
 
 Fusion is a 3D drawing software. We used Fusion to model prints, assemble them virtually, and visualize the robot before using recourses to make it.
 The Fusion software was easy to get started with. We were both students during the summer project, so we got access to the Fusion software through [student licenses](https://www.autodesk.com/education/edu-software/overview?sorting=featured&filters=individual). The software itself is easy enough to install and learn as the AutoCAD site contains a [90-minute course](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes) with tutorial videos, readable step tutorials and even exercises that you can take to easier get into the Fusion software. At the end of the course, you get to test yourself in a final test, to see if you remember the most important elements of Fusion. After taking the course, we were able to immediately start drawing and planning the physical form of the robot effectively.
