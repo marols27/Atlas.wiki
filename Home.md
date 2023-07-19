@@ -1,4 +1,4 @@
-# JoMBot (WORK IN PROGRESS)
+# The JoMBot Project (WORK IN PROGRESS)
 
 ## Welcome
 
