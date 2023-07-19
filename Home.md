@@ -23,7 +23,7 @@ During the JoMBot project, we used many different tools for drawing, printing, p
 ### Tools, Software, and Experiences Overview
 
 - [Fusion 360 (Fusion)](#fusion-360-fusion)
-    - [About](#about1)
+    - [About](#about-1)
     - [Learning](#learning-1)
     - [Recommendations](#recommendations-1)
 - [Licensing](#licensing)
@@ -39,7 +39,7 @@ During the JoMBot project, we used many different tools for drawing, printing, p
 
 ### Fusion 360 (Fusion)
 
-#### About {#about1}
+<h4 id='about-1'>About</h4>
 
 Fusion is a 3D drawing software provided by Autodesk. Autodesk provides multiple software tools for 3D drawing and other kinds of drawings if you are interested in more of Autodesk's tools check out their [product site](https://www.autodesk.com/products) or visit their [main website](https://www.autodesk.com/). Fusion provides you with lots of different options to draw, model, sketch, render, and visualize any 3D project you might want to make. Fusion also provides you with import options that you can import drawings and objects from other software's such as Inventor and AutoCAD as well as the ability to export 3D objects to other applications or 3D printer software's such as Bambu Studio that we are using for this project. More info about our use of [Bambu Studio](#bambu-studio) in its own article further down.
 
