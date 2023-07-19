@@ -1,4 +1,4 @@
-# JoMBot Wiki (WORK IN PROGRESS)
+# JoMBot (WORK IN PROGRESS)
 
 ## Welcome
 
