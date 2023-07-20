@@ -247,21 +247,38 @@ During the project we had our fear share errors and solutions, and this part lis
 
 ### 3D printing
 
-#### Stability Problem
+#### Introduction
+
+During our project, we did a lot of 3D printing. The only parts we did not print was the rods connecting the arms, engines, and smaller bearings. We have had our fear share of prints failures that lead to practical thinking to redesign to make the parts better. So this is a list of discoveries we made to work around's.
+
+#### 3D Printing Overview
+
+- [Stability](#stability)
+- [Base Deformation](#base-deformation)
+- [Enhancing Design Precision and Effective Flaw Management](#enhancing-design-precision-and-effective-flaw-management)
+- [Screw Holes](#screw-holes)
+
+#### Stability
 
 The Stability Problem had to do with tall and thin objects. As the printing was done, the printer was shaking a lot. The printer was set on a table which amplified the shaking and resulted in the prints tipping over. To solve the problem, we decreased the acceleration of the print in the slicer software. We also made use of the slicer software's Raft function to make the print more stable. If you ever are going to print such prints, check the slicer software for the Raft function as well as the ability to decrease the acceleration.
 
 [Back to the top](#jombot-wiki)
 
-#### Base Deformation Problem
+#### Base Deformation
 
-The Deformation Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. For this problem we did not try much to solve as it got better for every print. But some things that we suspected to help, was the raft function in the slicer, slowing down the printing speed or increasing the duration of the printing process.
+The Base Deformation Problem or Warping Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. For this problem we did not try much to solve as it got better for every print. But some things that we suspected to help, was the raft function in the slicer, slowing down the printing speed or increasing the duration of the printing process.
 
 [Back to the top](#jombot-wiki)
 
-#### Enhancing Design Precision and Effective Flaw Management
+#### Enhancing Design Precision and Effective Flaw ManagementYou 
 
 During the process of designing and printing parts for the JoMbot, we have realized the crucial importance of accurate measurements and design decisions. We encountered both obvious and less obvious design flaws that necessitated reprinting or post-modification. These flaws resulted in not only wasted plastic but, more significantly, wasted time. To enhance the efficiency of the process, we recognized the need for greater precision during this phase. However, we also acknowledged the necessity of maintaining an open mind and flexibility to address any unforeseen flaws that may arise.
+
+[Back to the top](#jombot-wiki)
+
+#### Screw Holes
+
+Screw holes where ok to manage. We did not use the thread function in Fusion. Instead, we made the screw holes a little bit bigger than the screw threads and used a nut at the other end to hold everything in place. In some places and cases, we could not fit a nut to tight the screws in place, so we used heat inserts instead. We also found out that creating holes for the nuts and screw heads in out parts made our surfaces look flusher as well as in some cases get the screw heads out of the way, so that we could use the space for moving parts instead. If you are creating some project where you are going to print anything and mount it with screws, do try to make the prints in such a way that you get the screw heads flush with the print surface. This will give the print a better final finish, save space, and save you a small amount of plastic. You could also make holes for the nuts if you use them, as well as cut the screws or get properly sized ones for your purpose, to make areas even neater.
 
 [Back to the top](#jombot-wiki)
 
