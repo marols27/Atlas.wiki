@@ -266,7 +266,7 @@ The Stability Problem had to do with tall and thin objects. As the printing was 
 
 #### Base Deformation
 
-The Base Deformation Problem or Warping Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. For this problem we did not try much to solve as it got better for every print. But some things that we suspected to help, was the raft function in the slicer, slowing down the printing speed or increasing the duration of the printing process.
+The Base Deformation Problem or Warping Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. This problem appears on bigger prints, because the more plastic you use, the more it will shrink when cooling. We found that one way to help this problem might be to decrease the amount of print in fill and to remember to use print glue. If you print a couple of times with the same layer of glue you used on your first print, you might see a difference in quality your prints as they get bigger. So, if you are printing something big, or something that has a big area of contact with the build plate, make sure to glue that area on to the plate to avoid the warping.
 
 [Back to the top](#jombot-wiki)
 
