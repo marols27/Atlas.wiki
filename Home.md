@@ -96,7 +96,11 @@ And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https:/
 
 ### Python
 
-During this project we used Python as our main programming language. We used Python to program the robot itself, and for calculating different aspects of the robot projects, such as the kinematic structure.
+During this project we used Python as our programming language. We used Python to program the robot itself, to connect our computers to the Dynamixel motors and to drive them. We also used different libraries like Adatools and Dynamixel SDK (SDK) to help us program the robot. More about them below.
+Learning to code was easy as we both had experience from before with programming and programming languages. We made to different programs, one using Adatools and one using the SDK. As we learned to program, we began to structure our code better. to start out we used the example codes that we were provided with to test and learn the original codes from the libraries, and so on we took what we had learned from the original test codes and made our own functions and classes while using the SDK to better run the robot.
+
+The one using Adatools was a toolbox for simulating the cinematic structure of the robot, which was fairly easy to get into. However, the SDK was a lot more difficult to learn. The Dynamixel engines are not always consistent, some have 4 pin connector cables to them and others 3, some are big and some smaller. Because of the inconsistency of the engines the SDK has a broad spectrum of functions that suits the different engines better than others, and to keep track of each function that you need for your set of engines might be difficult.
+
 
 [Back to the top](#jombot-wiki)
 
