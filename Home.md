@@ -34,7 +34,7 @@ During the JoMBot project, we used many different tools for drawing, printing, p
 - [Visual Studio Code (VS Code)](#visual-studio-code-vs-code)
 - [Python](#python)
     - [Adatools](#adatools)
-- [DynamixelSDK](#dynamixelsdk)
+    - [Dynamixel SDK](#dynamixel-sdk)
 - [Dynamixel Wizard 2.0](#dynamixel-wizard-2.0)
 - [Heat Inserts](#heat-inserts)
 
@@ -97,27 +97,28 @@ And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https:/
 ### Python
 
 During this project we used Python as our programming language. We used Python to program the robot itself, to connect our computers to the Dynamixel motors and to drive them. We also used different libraries like Adatools and Dynamixel SDK (SDK) to help us program the robot. More about them below.
-Learning to code was easy as we both had experience from before with programming and programming languages. We made to different programs, one using Adatools and one using the SDK. As we learned to program, we began to structure our code better. to start out we used the example codes that we were provided with to test and learn the original codes from the libraries, and so on we took what we had learned from the original test codes and made our own functions and classes while using the SDK to better run the robot.
-
-The one using Adatools was a toolbox for simulating the cinematic structure of the robot, which was fairly easy to get into. However, the SDK was a lot more difficult to learn. The Dynamixel engines are not always consistent, some have 4 pin connector cables to them and others 3, some are big and some smaller. Because of the inconsistency of the engines the SDK has a broad spectrum of functions that suits the different engines better than others, and to keep track of each function that you need for your set of engines might be difficult.
+Learning to code was easy as we both had experience from before with programming and programming languages. We made to different programs, one using Adatools and one using the SDK. As we learned to program, we began to structure our code better. to start out we used the example codes that we were provided with to test and learn the original codes from the libraries, and so on we took what we had learned from the original test codes and made our own functions and class while using the SDK to better run the robot. More about the class, its functions, and how to use them you will find on the [README page](https://github.com/marols27/JomBot/blob/main/README.md).
 
 
 [Back to the top](#jombot-wiki)
 
 #### Adatools
 
-Adatools is a Python library we used to design the kinematic structure of the robot, to visualize it virtually before we made most of the parts.
+Adatools is a Python library we used to design and visualize the kinematic structure virtually of the robot. It was quite easy to install as the README web page [(direct link)](https://github.com/frdedynamics/adatools/blob/master/README.md) had clear and simple instructions about how to install the library. The library itself would have been a bit trickier to start using, as the GitHub Page [(direct link)](https://github.com/frdedynamics/adatools/tree/master) only contained example codes with the most general usage for function the library. This should in theory be enough to learn how to use the library, but what would make it easier to learn would be to have a portion in the read me as a descriptive page of what each function and its settings did. It would not have to be verry detailed but give some clear instruction on how to use the functions.
+Luckily, we got help from the creator from the library to understand how the different functions are to be used, and the understanding of the library was incredibly much easier.
 
 [Back to the top](#jombot-wiki)
+
+#### Dynamixel SDK
+
+The Dynamixel SDK (link) plays an important part in effectively communicating with the arm. The SDK includes functions, classes and tests for a handful of common languages like C, C#, C++, Python, Java, Matlab, LabVIEW and Ros. Naturally we used the python version of the library. Again, here as with Adatools it was easy to install and use, but extremely difficult to get into as there where only examples of the code, and not actually descriptions of the functions anywhere. Whenever we needed to do something with the robot, we only had the example code to guide us with, and a FAQ that rarely gets any replies. Eventually we discovered what made the connections connect, and the robots move. We then took what we had learned from the code to make our own class with functions for setting the robot properties, and to make any movement or action reduced from lines of code down to just a function call with some basic parameters. Further we could not find any way of setting important dynamixel properties such as speed, acceleration, or movement modes. We knew it was possible through the dynamixel wizard, but we could not find any way to set such options through the Python code. We had our trials and errors to search for the parameters anywhere. But could not find out how to do it.
+More about the classes and functions and how to use them you can find at our README page.
 
 ### Dynamixel Wizard 2.0
 
 The Dynamixel Wizard 2.0 software serves the purpose of connecting to and initializing the Dynamixel motors that we are utilizing for the robot's limbs.
 
 [Back to the top](#jombot-wiki)
-
-### Dynamixel SDK
-The dynamixel SDK plays an important part in effectivliy communicating with the arm. The SDK includes fuctions, classes and tests for a handfull of common languages like C, C#, C++, Python, Java, matlab, labview and ros.
 
 ### Heat Inserts
 
