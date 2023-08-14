@@ -303,5 +303,9 @@ Although printing new parts was a possibility, we chose drilling as it allowed u
 
 [Back to the top](#jombot-wiki)
 
+#### Arranging joints and offsets
+During the initial phase of selecting joint configurations, our initial assumption was that we could engineer a robot that would exclusively exhibit favorable attributes while effectively mitigating any associated drawbacks. However, this belief did not align with our eventual findings. Through the application of offsets, we discerned the capability to significantly enhance the robot's range of motion. Notably, a substantial majority of joint constraints were attributed to instances of physical interference. As a result, the robot's operational proximity to the socket became compromised.
+
+In hindsight, if presented with the opportunity to undertake the project anew, we would proactively explore the integration of offsets to optimize the robot's range. Additionally, we would adopt an approach that prioritizes enhanced coordination between the printed components, thereby precluding instances of collision and subsequently preserving its inherent flexibility.
 
 
