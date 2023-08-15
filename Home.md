@@ -308,4 +308,8 @@ During the initial phase of selecting joint configurations, our initial assumpti
 
 In hindsight, if presented with the opportunity to undertake the project anew, we would proactively explore the integration of offsets to optimize the robot's range. Additionally, we would adopt an approach that prioritizes enhanced coordination between the printed components, thereby precluding instances of collision and subsequently preserving its inherent flexibility.
 
+### Inverse Kinematics Programming
+
+This was a difficult task as we only had a couple of days left to master it and implement and use it in this project. For our project it was almost straight forward using it but the adatools preset zero value position was different from our robots actual zero pose. Calculating how to fit the offset in the already strange ranges of the tools where difficult as the minimum and maximum values of each joint where different, and the ranges waryating based on the minmax values. However, after a lot of calculations and leaps of faith we finally came to a functionality or mathematical solution that we believe works fine. However, this is not properly tested so be mindful for any errors if you ever use our cinematic structure programming, but if you do use it and it works perfectly that's great! It is not expected to work, but we did try.
+
 
