@@ -1,12 +1,12 @@
-# The JoMBot Project (WORK IN PROGRESS)
+# The Atlas Project (WORK IN PROGRESS)
 
 ## Welcome
 
-Welcome to the JoMBot Project. In this Wiki you can read about the JoMBot project, why, how, and by whom it was performed, challenges, experiences, tests, results, tools, and software we used. For more information about using the robot and how to program it, check out the [README](https://github.com/marols27/JomBot/blob/main/README.md) page.
+Welcome to the Atlas Project. In this Wiki you can read about the Atlas project, why, how, and by whom it was performed, challenges, experiences, tests, results, tools, and software we used. For more information about using the robot and how to program it, check out the [README](https://github.com/marols27/Atlas/blob/main/README.md) page.
 
 ## Introduction
 
-The JoMBot project was made to test a master's degree class for [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/) and [HVL Robotics](https://www.hvl.no/en/research/group/robotics/), to look for difficulties and provide the school width recommendations on how they could make the class more effective. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together during the summer of 2023. During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges, tools, and software to this project and wrote down our experiences to this wiki. 
+The Atlas project was made to test a master's degree class for [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/) and [HVL Robotics](https://www.hvl.no/en/research/group/robotics/), to look for difficulties and provide the school width recommendations on how they could make the class more effective. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together during the summer of 2023. During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges, tools, and software to this project and wrote down our experiences to this wiki. 
 
 So, this wiki page will serve as a log of the entire project, as well as a list of different articles about everything we learned about different tools, software and aspects of the project. You will find articles on a couple of tests we performed such as stressing 3D prints with plastic and tests on a 3D printed bearing and you will find articles about building a robot arm itself.
 
@@ -14,11 +14,11 @@ So, this wiki page will serve as a log of the entire project, as well as a list 
 
 This project was conducted with access to a lab, and width the help from other collaborators which means that we got access to any kind of tools we might need. So, if you want to try out such a project for yourself, remember to check if you have the tools and recourses required to make it.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ## Tools, Software, and Experiences
 
-During the JoMBot project, we used many different tools for drawing, printing, programming, and documenting the robot arm. In this list we have included many of the tools we used and provided information about what kind of tools they are, why we used them, how we learned to use some of the tools, and recommendations and experiences for others to use the tools. For an overview on the different tools we used, see the [Tools, Software, and Experiences Overview](#tools-software-and-experiences-overwview) down below.
+During the Atlas project, we used many different tools for drawing, printing, programming, and documenting the robot arm. In this list we have included many of the tools we used and provided information about what kind of tools they are, why we used them, how we learned to use some of the tools, and recommendations and experiences for others to use the tools. For an overview on the different tools we used, see the [Tools, Software, and Experiences Overview](#tools-software-and-experiences-overwview) down below.
 
 ### Tools, Software, and Experiences Overview
 
@@ -55,7 +55,7 @@ After using the software for a while, we also wanted to learn to use more define
 The software was easy to learn because of Autodesk's easy to use courses. If you wish to learn how to use Fusion or are going to take on any Fusion project, we strongly recommend that you take the [90-minute course](https://www.autodesk.com/certification/learn/course/learn-fusion-360-in-90-minutes) before starting a project. This way you will get the best set of base knowledge you need to begin drawing, and you will get better results from the course if you use the features after you have learned them as in a project. To start out with Fusion we do not recommend the [2nd course](https://www.autodesk.com/certification/learn/module/fusion360-intro-to-3d-modeling-associate-parametric-modeling-in-fusion-360:-sketching) we mentioned immediately when starting out. The course, or the functionalities taught in the course is for more advanced uses of Fusion. If you have been using Fusion for a while and are constantly recreating features or components to fit your needs, then we strongly recommend this course. As for basic uses you won't need it, but it can prove helpful in some cases. Other than the courses we mentioned, the Autodesk page is filled to the brim with different courses specializing you on different areas of Fusion. If you want to browse the courses for fusion, use this link: [https://www.autodesk.com/certification/learn/catalog/product/Fusion%20360](https://www.autodesk.com/certification/learn/catalog/product/Fusion%20360). You can also browse the page for courses regarding different applications other than Fusion.
 Other than the courses the best way to continue to develop experience in fusion is to use it for different projects.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Bambu Studio
 
@@ -92,22 +92,22 @@ And one more useful link [https://docs.gitlab.com/ee/user/markdown.html](https:/
 
 ### Visual Studio Code (VS Code)
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Python
 
 During this project we used Python as our programming language. We used Python to program the robot itself, to connect our computers to the Dynamixel motors and to drive them. We also used different libraries like Adatools and Dynamixel SDK (SDK) to help us program the robot. More about them below.
-Learning to code was easy as we both had experience from before with programming and programming languages. We made to different programs, one using Adatools and one using the SDK. As we learned to program, we began to structure our code better. to start out we used the example codes that we were provided with to test and learn the original codes from the libraries, and so on we took what we had learned from the original test codes and made our own functions and class while using the SDK to better run the robot. More about the class, its functions, and how to use them you will find on the [README page](https://github.com/marols27/JomBot/blob/main/README.md).
+Learning to code was easy as we both had experience from before with programming and programming languages. We made to different programs, one using Adatools and one using the SDK. As we learned to program, we began to structure our code better. to start out we used the example codes that we were provided with to test and learn the original codes from the libraries, and so on we took what we had learned from the original test codes and made our own functions and class while using the SDK to better run the robot. More about the class, its functions, and how to use them you will find on the [README page](https://github.com/marols27/Atlas/blob/main/README.md).
 
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 #### Adatools
 
 Adatools is a Python library we used to design and visualize the kinematic structure virtually of the robot. It was quite easy to install as the README web page [(direct link)](https://github.com/frdedynamics/adatools/blob/master/README.md) had clear and simple instructions about how to install the library. The library itself would have been a bit trickier to start using, as the GitHub Page [(direct link)](https://github.com/frdedynamics/adatools/tree/master) only contained example codes with the most general usage for function the library. This should in theory be enough to learn how to use the library, but what would make it easier to learn would be to have a portion in the read me as a descriptive page of what each function and its settings did. It would not have to be verry detailed but give some clear instruction on how to use the functions.
 Luckily, we got help from the creator from the library to understand how the different functions are to be used, and the understanding of the library was incredibly much easier.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 #### Dynamixel SDK
 
@@ -118,7 +118,7 @@ More about the classes and functions and how to use them you can find at our REA
 
 The Dynamixel Wizard 2.0 software serves the purpose of connecting to and initializing the Dynamixel motors that we are utilizing for the robot's limbs.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Heat Inserts
 
@@ -127,7 +127,7 @@ In some cases, we had difficulties with just tightening the screws to the bear p
 
 If you are going to try to attempt a heat insertion. We recommend that you do a couple of test prints first to test the best size of the insert holes and to get a better feel for the insertion process. When we made our inserts, we first tried to use a soldering iron without any tip attached. The surface of the soldering iron was then completely flat, and the thought was to then try to push the inserts as straight down as possible with the flat surface. The problem was that the surface was bigger than the inserts itself, and it was not easy to control the direction of which the insert was flowing with just a flat surface of the soldering iron. So, we attached one of the bolts' soldering tips with a cone like shape and inserted the rest with a little bit more control. For this project we like stated we used a soldering iron, but you can find tools to easier help you make better heat inserts. You can find soldering tips that are shaped to perfectly fit the insertions for better control during the insertion process, and there is even heat insert press tools out there to help you guide the insertions perfectly. And if you don't have the economy or just don't want to get the high-end tools for a tiny print job insertion, you can also get away with just a normal soldering iron and some practice.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ## Tests
 
@@ -152,7 +152,7 @@ We asked ourselves what the best cross sections for this project would be in ter
 
 To conduct the test, we printed 4 different prints from tree cross sections. The cross sections we tested were a H-beam, a Donut Square-beam and two Square-beams. The two square beams had one difference, where one among them were printed vertically and the other horizontally. We also conducted the test twice on the H-beam as it has different results based on its rotations. So, we tested the H-beam standing up and lying down. In one of the two ends of the beams, we also put or drilled in wholes, with an equal distance from the end to easier tie weight to the beams. The cross sections where limited to 1 cm^2^ and the length of each beam where set to 173 mm. When planning the test, we were originally going for 15 cm but changed it to 20 cm. The 20 cm prints failed at 173 mm during the print as they tipped over. However, we decided that the quality of the 173 mm long prints was good enough lengthwise to use and printed the rest accordingly. The center of the holes drilled where positioned at the center of the beams, 17 mm from one of the ends.
 
-<img src="https://github.com/marols27/JomBot/blob/main/images/Cross_Sections.png" width="50%" height="50%">
+<img src="https://github.com/marols27/Atlas/blob/main/images/Cross_Sections.png" width="50%" height="50%">
 
 *Image of the different beams and where the holes were drilled.*
 
@@ -166,7 +166,7 @@ More on the problems listed, you will find under the [3D printing](#3d-printing)
 The test itself consisted of a bottle of water weighing about 616 grams, the beams, a flexible ruler, string and some clamps. To document the project, we used a camera with stand to take images, and we used a table to conduct the project on.
 The ruler was clamped down to the table with one of the arms, while the rest of it the arms sticking out of the table edge. We then used another clamp to clamp together all the arms of the ruler so we could use the ruler to visualize distances. Next up we used another clamp to clamp down one end of the beam to be tested and tied the bottle of water to the other end using the drilled whole.
 
-<img src="https://github.com/marols27/JomBot/blob/main/images/Settup%20Image.jpg" width="50%" height="50%">
+<img src="https://github.com/marols27/Atlas/blob/main/images/Settup%20Image.jpg" width="50%" height="50%">
 
 *Image of the settup we used to test each beam.*
 
@@ -176,11 +176,11 @@ In the following table, you see the description of what we were testing, an imag
 
 | Cross Section Name | Beam Without Load | Beam With Load |
 | --- | --- | --- |
-| H Beam Lying Down | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/A%20H%20Beam%20Lying%20Loaded.JPG"> |
-| H Beam Standing Up | <img src="https://github.com/marols27/JomBot/blob/main/images/B%20H%20Beam%20Standing.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/B%20H%20Beam%20Standing%20Loaded.JPG"> |
-| Square Beam Laying Down Print | <img src="https://github.com/marols27/JomBot/blob/main/images/C%20Square%20Beam%20Laying%20Down%20Print.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/C%20Square%20Laying%20Down%20Print%20Loaded.JPG"> |
-| Square Beam Standing Up Print | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print%20Loaded.JPG"> |
-| Square Donut Beam | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/JomBot/blob/main/images/E%20Square%20Donut%20Beam%20Loaded.JPG"> |
+| H Beam Lying Down | <img src="https://github.com/marols27/Atlas/blob/main/images/A%20H%20Beam%20Lying.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/Atlas/blob/main/images/A%20H%20Beam%20Lying%20Loaded.JPG"> |
+| H Beam Standing Up | <img src="https://github.com/marols27/Atlas/blob/main/images/B%20H%20Beam%20Standing.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/Atlas/blob/main/images/B%20H%20Beam%20Standing%20Loaded.JPG"> |
+| Square Beam Laying Down Print | <img src="https://github.com/marols27/Atlas/blob/main/images/C%20Square%20Beam%20Laying%20Down%20Print.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/Atlas/blob/main/images/C%20Square%20Laying%20Down%20Print%20Loaded.JPG"> |
+| Square Beam Standing Up Print | <img src="https://github.com/marols27/Atlas/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/Atlas/blob/main/images/D%20Square%20Beam%20Standing%20Up%20Print%20Loaded.JPG"> |
+| Square Donut Beam | <img src="https://github.com/marols27/Atlas/blob/main/images/E%20Square%20Donut%20Beam.JPG" width="97%" height="97%"> | <img src="https://github.com/marols27/Atlas/blob/main/images/E%20Square%20Donut%20Beam%20Loaded.JPG"> |
 
 The Square Beam Laying Down Print where already slightly bent before applying the load. But if we compare the difference in bends between the Laying Down and Standing Up Squares, there is a slight difference between the two. Where the standing up print is slightly more bent than the laying down one.
 Then when we compare the vertically printed beams, we clearly see that the beam with the biggest bend change is the normal square one. Then ranging from the biggest bend difference to the smallest:
@@ -200,7 +200,7 @@ The horizontally printed square was not included as the difference can be applie
 
 Based on the different test results we found that the Laying Down H Beam was the strongest cross section. To make it even stronger you could print it horizontally. Also, during this test we used no kind of optimization formulars to find the best dimensions for each cross section, we only made sure that the area of the cross section was 1 cm^2^. So, if you would make the beams even stronger you could find out the optimal thicknesses for the Square Donut Beam and the H Beam as these can also have great effect on the result.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Bearings test
 
@@ -209,11 +209,11 @@ We found the bearings we needed at this [Autodesk Instructables](https://www.ins
 After the print, the assembling process was easy. The only challenge was to correctly place each bearing cylinder as they were small and had alternating rotation.
 Here is the Fusion 360 file and the finished assembly:
 
-<img src="https://github.com/marols27/JomBot/blob/main/images/TestBearings.jpg" width="50%" height="50%">
+<img src="https://github.com/marols27/Atlas/blob/main/images/TestBearings.jpg" width="50%" height="50%">
 
 The printed bearing seemed to be nice at first glance. The edges are a little rough and it did have some resistance when turning but nothing that we thought would cause any major issues. The inner circle was not perfectly ridged, as it had a movement margin close to 1 mm. Which meant that the print was going to have some margin of inaccuracy. We thought that there where ways to stabilize the robot by using some kind of support, base or another set of bearings.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Motor affix test
 
@@ -227,7 +227,7 @@ In the third test, we succeeded in connecting the engine using two screws, but t
 
 Finally, in the fourth and final test, we achieved the desired outcome, as all four screws aligned properly with the design, firmly affixing the motor with minimal movement.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Test printing the robotarm socket
 
@@ -243,12 +243,12 @@ Another concern raised pertains to the insufficiency of flexibility in the affix
 
 Overall, these issues necessitate improvements in order to rectify the aforementioned design flaws.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ### Testing Motor Functionality for the Socket: Ensuring Smooth Operation
 With the socket ready for testing, we prepared the Dynamixel Wizard 2.0 software. This software helps us detect the hardware and send instructions to the motor. We then gave some rotation instructions to see if the cog configuration would yield the desired result. However, the first time around, the distance between them was a bit too short, so we adjusted the motor a few millimeters away. The result was a robot arm socket that worked as intended.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 ## Experiences
 
@@ -271,25 +271,25 @@ During our project, we did a lot of 3D printing. The only parts we did not print
 
 The Stability Problem had to do with tall and thin objects. As the printing was done, the printer was shaking a lot. The printer was set on a table which amplified the shaking and resulted in the prints tipping over. To solve the problem, we decreased the acceleration of the print in the slicer software. We also made use of the slicer software's Raft function to make the print more stable. If you ever are going to print such prints, check the slicer software for the Raft function as well as the ability to decrease the acceleration.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 #### Base Deformation
 
 The Base Deformation Problem or Warping Problem had to width the base of a print. When the area in contact with the print bed was too big, the print warped or shrank because of the temperature change in the plastic. On smaller prints this doesn't affect the print that much but the bigger the print base the worse it gets. This problem appears on bigger prints, because the more plastic you use, the more it will shrink when cooling. We found that one way to help this problem might be to decrease the amount of print in fill and to remember to use print glue. If you print a couple of times with the same layer of glue you used on your first print, you might see a difference in quality your prints as they get bigger. So, if you are printing something big, or something that has a big area of contact with the build plate, make sure to glue that area on to the plate to avoid the warping.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 #### Enhancing Design Precision and Effective Flaw ManagementYou 
 
-During the process of designing and printing parts for the JoMbot, we have realized the crucial importance of accurate measurements and design decisions. We encountered both obvious and less obvious design flaws that necessitated reprinting or post-modification. These flaws resulted in not only wasted plastic but, more significantly, wasted time. To enhance the efficiency of the process, we recognized the need for greater precision during this phase. However, we also acknowledged the necessity of maintaining an open mind and flexibility to address any unforeseen flaws that may arise.
+During the process of designing and printing parts for the Atlas, we have realized the crucial importance of accurate measurements and design decisions. We encountered both obvious and less obvious design flaws that necessitated reprinting or post-modification. These flaws resulted in not only wasted plastic but, more significantly, wasted time. To enhance the efficiency of the process, we recognized the need for greater precision during this phase. However, we also acknowledged the necessity of maintaining an open mind and flexibility to address any unforeseen flaws that may arise.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 #### Screw Holes
 
 Screw holes where ok to manage. We did not use the thread function in Fusion. Instead, we made the screw holes a little bit bigger than the screw threads and used a nut at the other end to hold everything in place. In some places and cases, we could not fit a nut to tight the screws in place, so we used heat inserts instead. We also found out that creating holes for the nuts and screw heads in out parts made our surfaces look flusher as well as in some cases get the screw heads out of the way, so that we could use the space for moving parts instead. If you are creating some project where you are going to print anything and mount it with screws, do try to make the prints in such a way that you get the screw heads flush with the print surface. This will give the print a better final finish, save space, and save you a small amount of plastic. You could also make holes for the nuts if you use them, as well as cut the screws or get properly sized ones for your purpose, to make areas even neater.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 
 <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAMAAADXqc3KAAAAt1BMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8AAAAzMzP6+vri4uISEhKKioqtra2dnZ2EhIR9fX10dHRkZGQdHR3t7e3Hx8e5ubm1tbWoqKhWVlZKSko4ODgICAjv7+/o6OjMzMyxsbFOTk4pKSkXFxcEBAT29vbW1tZ6enpISEgLCwvhzeX+AAAAGXRSTlMANRO0nHRJHfnskIxQRKh89syDVwTWZjEJxPFEswAAAOFJREFUKM+1j+lygkAQhIflEAJe0Rw9u4CCeKKoSTTX+z9XoMJWWeX+ssrvZ3f19DQ5zOw/0DUMQPlmQ72bE2adBp8/Rp3CQUi3ILx+bxj4fjDs9T1Bmo6bbPPN8aDU4bjJt4nb+de789kSFyxn826jW3ICLNZZKU8nWWbrBTCRVm04U8TpjquRFf1Go0d7l8aYOrUR7FGEFr1S9LGymwthgX2gE/Kl0cHPOtF2xOWZ5QpIC93RflW4InkDoPRXesd5LJIMQPzV7tCMa7f6BvhJL79AVDmYTNQ1NhnxbI/uwB8H5Bjd4zQPBAAAAABJRU5ErkJggg==">
@@ -301,7 +301,7 @@ To address the problem, we opted to make modifications after printing the parts 
 
 Although printing new parts was a possibility, we chose drilling as it allowed us to save time and had a minimal impact on the overall performance of the robot.
 
-[Back to the top](#jombot-wiki)
+[Back to the top](#Atlas-wiki)
 
 #### Arranging joints and offsets
 During the initial phase of selecting joint configurations, our initial assumption was that we could engineer a robot that would exclusively exhibit favorable attributes while effectively mitigating any associated drawbacks. However, this belief did not align with our eventual findings. Through the application of offsets, we discerned the capability to significantly enhance the robot's range of motion. Notably, a substantial majority of joint constraints were attributed to instances of physical interference. As a result, the robot's operational proximity to the socket became compromised.
