@@ -2,11 +2,11 @@
 
 ## Welcome
 
-Welcome to the Atlas Project. In this Wiki you can read about the Atlas project, why, how, and by whom it was performed, challenges, experiences, tests, results, tools, and software we used. For more information about using the robot and how to program it, check out the [README](https://github.com/marols27/Atlas/blob/main/README.md) page.
+Welcome to the Atlas Project (earlier known as the JoMbot project). In this Wiki you can read about the Atlas project, why, how, and by whom it was performed, challenges, experiences, tests, results, tools, and software we used. For more information about using the robot and how to program it, check out the [README](https://github.com/marols27/Atlas/blob/main/README.md) page.
 
 ## Introduction
 
-The Atlas project was made to test a master's degree class for [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/) and [HVL Robotics](https://www.hvl.no/en/research/group/robotics/), to look for difficulties and provide the school width recommendations on how they could make the class more effective. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together during the summer of 2023. During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges, tools, and software to this project and wrote down our experiences to this wiki. 
+The Atlas project, (earlier named the JoMbot project), was made to test a master's degree class for [Western Norway University of Applied Sciences (HVL)](https://www.hvl.no/) and [HVL Robotics](https://www.hvl.no/en/research/group/robotics/), to look for difficulties and provide the school width recommendations on how they could make the class more effective. We were two summer students, (Jobjørn Røkenes Myren and Martin Repvik Olsbø), working on this project together during the summer of 2023. During the project, our main goal was to build a robot arm, program it, and do a test run. We also looked into different challenges, tools, and software to this project and wrote down our experiences to this wiki. 
 
 So, this wiki page will serve as a log of the entire project, as well as a list of different articles about everything we learned about different tools, software and aspects of the project. You will find articles on a couple of tests we performed such as stressing 3D prints with plastic and tests on a 3D printed bearing and you will find articles about building a robot arm itself.
 
