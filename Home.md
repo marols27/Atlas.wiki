@@ -1,4 +1,4 @@
-# The Atlas Project (WORK IN PROGRESS)
+# The Atlas Project
 
 ## Welcome
 
